@@ -67,7 +67,9 @@
       { "path": "/bulk-vermicompost", "label": "Bulk Supply" },
       { "path": "/packaging-sizes", "label": "Packaging" },
       { "path": "/quality-lab-reports", "label": "Quality" },
-      { "path": "/pan-india-supply", "label": "Pan-India Wholesale" }
+      { "path": "/pan-india-supply", "label": "Pan-India Wholesale" },
+      { "path": "/blogs/50kg-vermicompost-bag-quality-checklist/", "label": "50 kg Bag Quality Checklist" },
+      { "path": "/blogs/vermicompost-storage-moisture-shelf-life/", "label": "Storage & Shelf-Life FAQ" }
     ],
     "cta": { "title": "Apply for Dealer Program", "description": "WhatsApp your city, business type, and districts you cover." },
     "seo": {
@@ -128,7 +130,9 @@
       { "path": "/bulk-vermicompost", "label": "थोक" },
       { "path": "/packaging-sizes", "label": "पैकेजिंग" },
       { "path": "/quality-lab-reports", "label": "गुणवत्ता" },
-      { "path": "/pan-india-supply", "label": "पैन-इंडिया" }
+      { "path": "/pan-india-supply", "label": "पैन-इंडिया" },
+      { "path": "/blogs/50kg-vermicompost-bag-quality-checklist/", "label": "50 किलो गुणवत्ता चेकलिस्ट" },
+      { "path": "/blogs/vermicompost-storage-moisture-shelf-life/", "label": "भंडारण FAQ" }
     ],
     "cta": { "title": "डीलर आवेदन", "description": "शहर और क्षेत्र व्हाट्सप्प करें।" },
     "seo": {

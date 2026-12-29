@@ -272,7 +272,7 @@ function verifyLocal() {
     process.exit(1);
   }
 
-  for (const required of ['_headers', '_redirects', '404.html', 'robots.txt', 'sitemap.xml']) {
+  for (const required of ['_headers', '_redirects', '404.html', 'robots.txt', 'sitemap.xml', 'llms.txt']) {
     if (!fs.existsSync(path.join(browserDir, required))) {
       errors.push(`Missing required file: ${required}`);
     }

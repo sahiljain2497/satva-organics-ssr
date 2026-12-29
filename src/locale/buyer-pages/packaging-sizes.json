@@ -60,6 +60,7 @@
       { "path": "/bulk-vermicompost", "label": "Bulk Supply" },
       { "path": "/quality-lab-reports", "label": "Quality" },
       { "path": "/blogs/lucknow-home-garden-diy-vermicompost/", "label": "Home Garden DIY Guide" },
+      { "path": "/blogs/vermicompost-storage-moisture-shelf-life/", "label": "Storage & Shelf-Life FAQ" },
       { "path": "/contact", "label": "Contact" }
     ],
     "cta": { "title": "Ask Price for Your Quantity", "description": "Tell us pack size, district, and crop—we reply quickly on WhatsApp." },
@@ -116,6 +117,7 @@
       { "path": "/bulk-vermicompost", "label": "थोक" },
       { "path": "/quality-lab-reports", "label": "गुणवत्ता" },
       { "path": "/blogs/lucknow-home-garden-diy-vermicompost/", "label": "होम गार्डन DIY गाइड" },
+      { "path": "/blogs/vermicompost-storage-moisture-shelf-life/", "label": "भंडारण FAQ" },
       { "path": "/contact", "label": "संपर्क" }
     ],
     "cta": { "title": "कीमत पूछें", "description": "पैक, जिला, फसल व्हाट्सप्प करें।" },

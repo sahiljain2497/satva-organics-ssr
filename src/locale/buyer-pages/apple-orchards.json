@@ -64,6 +64,7 @@
       { "path": "/himachal-pradesh", "label": "Himachal Pradesh" },
       { "path": "/jammu-kashmir", "label": "Jammu & Kashmir" },
       { "path": "/bulk-vermicompost", "label": "Bulk Supply" },
+      { "path": "/blogs/apple-orchard-vermicompost-dosage-timing/", "label": "Dosage & Timing Guide" },
       { "path": "/blogs/hp-apple-farmer-success-satva-vermicompost/", "label": "Apple Orchard Field Guide" }
     ],
     "cta": { "title": "Get Orchard Dosage Guidance", "description": "Share your district and approximate tree count for pack and freight guidance." },
@@ -121,12 +122,13 @@
       { "path": "/himachal-pradesh", "label": "हिमाचल प्रदेश" },
       { "path": "/jammu-kashmir", "label": "जम्मू-कश्मीर" },
       { "path": "/bulk-vermicompost", "label": "थोक सप्लाई" },
+      { "path": "/blogs/apple-orchard-vermicompost-dosage-timing/", "label": "मात्रा और समय गाइड" },
       { "path": "/blogs/hp-apple-farmer-success-satva-vermicompost/", "label": "बागान फील्ड गाइड" }
     ],
     "cta": { "title": "बागान खुराक मार्गदर्शन", "description": "जिला और लगभग पेड़ संख्या साझा करें।" },
     "seo": {
       "title": "सेब बागान के लिए वर्मीकम्पोस्ट | सत्वा ऑर्गेनिक्स",
-      "description": "सेब बागान मिट्टी स्वास्थ्य, जड़ वृद्धि और थोक सप्लाई के लिए सत्वा वर्मीकम्पोस्ट।"
+      "description": "हिमाचल और जम्मू-कश्मीर सेब बागानों के लिए सत्वा ऑर्गेनिक्स वर्मीकम्पोस्ट—पेड़ उम्र अनुसार मात्रा, फूल से पहले समय और 50 किलो थोक सप्लाई।"
     },
     "schemaDescription": "सेब बागानों के लिए वर्मीकम्पोस्ट खुराक और थोक सप्लाई।",
     "areaServed": ["India"],

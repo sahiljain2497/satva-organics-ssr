@@ -60,7 +60,8 @@
       { "path": "/uttar-pradesh", "label": "Uttar Pradesh" },
       { "path": "/punjab-haryana", "label": "Punjab & Haryana" },
       { "path": "/bulk-vermicompost", "label": "Bulk Supply" },
-      { "path": "/blogs/vermicompost-vegetable-farming-dos-donts/", "label": "Vegetable Farming Guide" }
+      { "path": "/blogs/vermicompost-vegetable-farming-dos-donts/", "label": "Vegetable Farming Guide" },
+      { "path": "/blogs/polyhouse-tomato-capsicum-vermicompost-guide/", "label": "Tomato & Capsicum Guide" }
     ],
     "cta": { "title": "Polyhouse Crop Guide", "description": "Tell us your crop and district for pack and application tips." },
     "seo": {
@@ -116,12 +117,13 @@
       { "path": "/uttar-pradesh", "label": "उत्तर प्रदेश" },
       { "path": "/punjab-haryana", "label": "पंजाब और हरियाणा" },
       { "path": "/bulk-vermicompost", "label": "थोक" },
-      { "path": "/blogs/vermicompost-vegetable-farming-dos-donts/", "label": "सब्जी गाइड" }
+      { "path": "/blogs/vermicompost-vegetable-farming-dos-donts/", "label": "सब्जी गाइड" },
+      { "path": "/blogs/polyhouse-tomato-capsicum-vermicompost-guide/", "label": "टमाटर और शिमला मिर्च गाइड" }
     ],
     "cta": { "title": "पॉलीहाउस गाइड", "description": "फसल और जिला बताएँ।" },
     "seo": {
       "title": "पॉलीहाउस सब्जियों के लिए वर्मीकम्पोस्ट | सत्वा",
-      "description": "टमाटर, शिमला मिर्च, खीरा और संरक्षित खेती के लिए प्रीमियम वर्मीकम्पोस्ट।"
+      "description": "टमाटर, शिमला मिर्च और पंजाब-हरियाणा-हिमाचल पॉलीहाउस के लिए सत्वा ऑर्गेनिक्स वर्मीकम्पोस्ट—बेड तैयारी, गड्ढे की मात्रा, मिट्टी हवा और संरक्षित खेती गाइड।"
     },
     "schemaDescription": "पॉलीहाउस और संरक्षित सब्जी खेती के लिए वर्मीकम्पोस्ट।",
     "areaServed": ["India"],

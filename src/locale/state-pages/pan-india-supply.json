@@ -115,6 +115,10 @@
         "label": "Bulk Vermicompost"
       },
       {
+        "path": "/blogs/50kg-vermicompost-bag-quality-checklist/",
+        "label": "50 kg Quality Checklist"
+      },
+      {
         "path": "/quality-lab-reports",
         "label": "Quality & Lab Reports"
       },
@@ -259,6 +263,10 @@
       {
         "path": "/bulk-vermicompost",
         "label": "थोक वर्मीकम्पोस्ट"
+      },
+      {
+        "path": "/blogs/50kg-vermicompost-bag-quality-checklist/",
+        "label": "50 किलो गुणवत्ता चेकलिस्ट"
       },
       {
         "path": "/quality-lab-reports",

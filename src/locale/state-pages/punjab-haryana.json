@@ -109,6 +109,10 @@
         "label": "Polyhouse Farmers"
       },
       {
+        "path": "/blogs/polyhouse-tomato-capsicum-vermicompost-guide/",
+        "label": "Tomato & Capsicum Guide"
+      },
+      {
         "path": "/bulk-vermicompost",
         "label": "Bulk Vermicompost"
       },
@@ -248,6 +252,10 @@
       {
         "path": "/polyhouse-farmers",
         "label": "पॉलीहाउस किसान"
+      },
+      {
+        "path": "/blogs/polyhouse-tomato-capsicum-vermicompost-guide/",
+        "label": "टमाटर और शिमला मिर्च गाइड"
       },
       {
         "path": "/bulk-vermicompost",
