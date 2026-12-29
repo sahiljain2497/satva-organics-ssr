@@ -68,7 +68,8 @@
       { "path": "/pan-india-supply", "label": "Pan-India Wholesale" },
       { "path": "/packaging-sizes", "label": "Pack Sizes" },
       { "path": "/quality-lab-reports", "label": "Quality & Lab Reports" },
-      { "path": "/blogs/vermicompost-uses-farmers-guide/", "label": "10 Vermicompost Uses" }
+      { "path": "/blogs/vermicompost-uses-farmers-guide/", "label": "10 Vermicompost Uses" },
+      { "path": "/blogs/50kg-vermicompost-bag-quality-checklist/", "label": "50 kg Quality Checklist" }
     ],
     "cta": { "title": "Request a Bulk Quote", "description": "Tell us your district, quantity range, and crop—we usually reply within 2 hours." },
     "seo": {
@@ -148,7 +149,8 @@
       { "path": "/pan-india-supply", "label": "पैन-इंडिया थोक" },
       { "path": "/packaging-sizes", "label": "पैक साइज़" },
       { "path": "/quality-lab-reports", "label": "गुणवत्ता रिपोर्ट" },
-      { "path": "/blogs/vermicompost-uses-farmers-guide/", "label": "10 वर्मीकंपोस्ट उपयोग" }
+      { "path": "/blogs/vermicompost-uses-farmers-guide/", "label": "10 वर्मीकंपोस्ट उपयोग" },
+      { "path": "/blogs/50kg-vermicompost-bag-quality-checklist/", "label": "50 किलो गुणवत्ता चेकलिस्ट" }
     ],
     "cta": { "title": "थोक कोट माँगें", "description": "जिला, मात्रा और फसल बताएँ—आमतौर पर 2 घंटे में जवाब।" },
     "seo": {

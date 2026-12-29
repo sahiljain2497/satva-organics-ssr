@@ -63,6 +63,7 @@
       { "path": "/packaging-sizes", "label": "Packaging Sizes" },
       { "path": "/bulk-vermicompost", "label": "Bulk Supply" },
       { "path": "/blogs/npk-vermicompost-vs-chemical-fertilizers/", "label": "NPK vs Vermicompost Guide" },
+      { "path": "/blogs/vermicompost-vs-fym-gobar-khad/", "label": "Vermicompost vs FYM" },
       { "path": "/contact", "label": "Contact" }
     ],
     "cta": { "title": "Request Batch Details", "description": "WhatsApp your order size and district for current lot information." },
@@ -122,6 +123,7 @@
       { "path": "/packaging-sizes", "label": "पैकेजिंग" },
       { "path": "/bulk-vermicompost", "label": "थोक" },
       { "path": "/blogs/npk-vermicompost-vs-chemical-fertilizers/", "label": "NPK बनाम वर्मीकंपोस्ट गाइड" },
+      { "path": "/blogs/vermicompost-vs-fym-gobar-khad/", "label": "वर्मीकंपोस्ट बनाम गोबर खाद" },
       { "path": "/contact", "label": "संपर्क" }
     ],
     "cta": { "title": "बैच विवरण", "description": "ऑर्डर आकार और जिला व्हाट्सप्प करें।" },

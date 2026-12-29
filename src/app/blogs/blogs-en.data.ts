@@ -74,6 +74,7 @@ export const BLOGS_EN: BlogPost[] = [
         <li>Keep a 7–10 day gap if you must use fungicides—protect the microbes you just added.</li>
         <li>Track bloom, fruit set, and mandi grade—not just bag NPK numbers. Our <a href="/blogs/npk-vermicompost-vs-chemical-fertilizers/">NPK vs vermicompost guide</a> explains why.</li>
       </ul>
+      <p>For a kg-per-tree table by age and a pre-bloom / post-harvest calendar, use the <a href="/blogs/apple-orchard-vermicompost-dosage-timing/">apple orchard dosage and timing guide</a>.</p>
 
       <p class="blog-cta"><strong>Ready to plan your orchard season?</strong> See our <a href="/apple-orchards/">apple orchard guide</a>, <a href="/bulk-vermicompost/">bulk supply page</a>, or <a href="/contact/">contact us</a> for Shimla, Solan, and Kinnaur guidance.</p>
     `,
@@ -163,6 +164,8 @@ export const BLOGS_EN: BlogPost[] = [
         <li>Note the date; keep chemicals off that bed for a week if you can.</li>
       </ol>
 
+      <p>Tomato and capsicum houses need hole doses and aeration, not a copied open-field tonne rate—see the <a href="/blogs/polyhouse-tomato-capsicum-vermicompost-guide/">polyhouse tomato &amp; capsicum guide</a>.</p>
+
       <p class="blog-cta"><strong>Growing tomato, capsicum, or cucumber under cover?</strong> Read the <a href="/polyhouse-farmers/">polyhouse farmers page</a> or <a href="/contact/">contact us</a> for pack and freight guidance.</p>
     `,
   },
@@ -241,7 +244,7 @@ export const BLOGS_EN: BlogPost[] = [
         <li>Keep a 7–10 day gap from harsh fungicides.</li>
         <li>Trim chemical basal only after you see stand, colour, and soil feel improve.</li>
       </ol>
-      <p>Apple growers can pair this with the <a href="/apple-orchards/">orchard dosage guide</a>. Vegetable and polyhouse growers should start from the <a href="/blogs/vermicompost-vegetable-farming-dos-donts/">dos and don’ts article</a>.</p>
+      <p>Apple growers can pair this with the <a href="/apple-orchards/">orchard dosage guide</a>. Vegetable and polyhouse growers should start from the <a href="/blogs/vermicompost-vegetable-farming-dos-donts/">dos and don’ts article</a>. Comparing two organic manures—not bag NPK—is a different job: <a href="/blogs/vermicompost-vs-fym-gobar-khad/">vermicompost vs FYM (gobar khad)</a>.</p>
 
       <h2>Buying and Storing Without Guesswork</h2>
       <p>Ask what was checked on the lot: maturity, moisture, and screening. Store 50 kg bags in shade on a dry pallet and open only what you will mix that day. Hill UV and UP heat both dry microbes if bags sit slit on the road. If you are moving from a trial to farm scale, use <a href="/bulk-vermicompost/">bulk supply</a> so freight matches the district rather than stitching retail packs. None of this replaces a soil test; it only keeps the biology you paid for actually alive until it reaches the root zone.</p>
@@ -307,7 +310,7 @@ export const BLOGS_EN: BlogPost[] = [
       <p>Keep 50 kg bags off the wet road and out of direct UV. Open only what you will mix that day. Our <a href="/himachal-pradesh/">Himachal supply page</a> covers packs and hill freight; <a href="/packaging-sizes/">pack sizes</a> explains 1 kg versus farm bags if you are splitting a trial terrace from the main block.</p>
 
       <h2>A 10-Day Pre-Monsoon Sequence</h2>
-      <p>Day 1: soil test or at least a notebook of last year’s weak spots. Days 2–3: open drainage and repair bunds while the soil is still workable. Days 4–6: incorporate vermicompost on orchards and vegetable beds; irrigate if the sky stays clear. Days 7–10: sow cover on empty vegetable plots and walk terraces after the first shower. If a fungicide becomes necessary after a wet week, count ten days from the compost pass. That calendar is more useful than buying an extra urea bag the morning the clouds arrive.</p>
+      <p>Day 1: soil test or at least a notebook of last year’s weak spots. Days 2–3: open drainage and repair bunds while the soil is still workable. Days 4–6: incorporate vermicompost on orchards and vegetable beds; irrigate if the sky stays clear. Days 7–10: sow cover on empty vegetable plots and walk terraces after the first shower. If a fungicide becomes necessary after a wet week, count ten days from the compost pass. That calendar is more useful than buying an extra urea bag the morning the clouds arrive. Slot this week into the year-round <a href="/blogs/north-india-vermicompost-seasonal-calendar/">seasonal soil recovery calendar</a>.</p>
 
       <p class="blog-cta"><strong>Monsoon-ready?</strong> Stock Satva Vermicompost—<a href="/contact/">request supply</a> for Himachal, J&amp;K, and UP.</p>
     `,
@@ -803,7 +806,7 @@ export const BLOGS_EN: BlogPost[] = [
       <p>Field starting rates on the <a href="/uttar-pradesh/">UP guide</a> are a sensible baseline for cereals and vegetables. Do not invent a tonne figure to “catch up” in one afternoon.</p>
 
       <h2>Link the Seasons</h2>
-      <p>If kharif planting follows soon, connect this pass to <a href="/blogs/preparing-fields-monsoon-organic-manure/">monsoon prep</a> so you are not mixing twice in wet mud. Vegetable beds can follow <a href="/blogs/vermicompost-vegetable-farming-dos-donts/">transplant dos and don’ts</a>. Keep bags shaded; opened stock does not sit well through Holi guests and then a week of sun on the threshing floor.</p>
+      <p>If kharif planting follows soon, connect this pass to <a href="/blogs/preparing-fields-monsoon-organic-manure/">monsoon prep</a> so you are not mixing twice in wet mud. For the year-round pre-bloom, monsoon, and post-harvest view, use the <a href="/blogs/north-india-vermicompost-seasonal-calendar/">seasonal soil recovery calendar</a>. Vegetable beds can follow <a href="/blogs/vermicompost-vegetable-farming-dos-donts/">transplant dos and don’ts</a>. Keep bags shaded; opened stock does not sit well through Holi guests and then a week of sun on the threshing floor.</p>
 
       <h2>What Success Looks Like (No Fake Percentages)</h2>
       <p>Look for easier tillage, less crust after the next irrigation, and a soil smell that is earthy rather than dusty. Yield claims belong to your own notebook after the next harvest.</p>
@@ -942,6 +945,454 @@ export const BLOGS_EN: BlogPost[] = [
       <p>Do not let a mandi-price alert talk you into skipping irrigation the day you mix compost. Do not let a YouTube “dose chart” override a KVK test. Sensors are optional; incorporation is not. If the WhatsApp group starts forwarding unverified quintal claims, pin your own cost table instead. When the one-acre trial earns a second year, step up pack size through bulk enquiry rather than borrowing bags from five neighbours and losing the lot number.</p>
 
       <p class="blog-cta"><strong>Want to run a documented trial?</strong> <a href="/bulk-vermicompost/">Request bulk quote</a> or <a href="/contact/">contact Satva Organics</a> for North India supply.</p>
+    `,
+  },
+  {
+    title: 'How Much Vermicompost for Apple Trees?',
+    slug: 'apple-orchard-vermicompost-dosage-timing',
+    metaDescription:
+      'Kg-per-tree vermicompost rates by apple tree age, plus pre-bloom and post-harvest timing for Himachal orchards. Conservative starting doses—not lab claims.',
+    author: 'Satva Organics',
+    date: '2026-12-29',
+    updatedDate: UPDATED,
+    tags: ['Apple Farming', 'Dosage Guide', 'Himachal Pradesh', 'Organic Farming'],
+    regions: ['HP'],
+    salesPagePath: '/apple-orchards/',
+    salesCtaLabel: 'Get Apple Orchard Dosage Guide',
+    imageUrl: '/assets/blogs/hp_apple_farmer_1778999525529.webp',
+    faqs: [
+      {
+        question: 'How many kg of vermicompost per mature apple tree?',
+        answer:
+          'Start with 5–8 kg per mature bearing tree under the canopy drip line. Increase only after a soil test and if canopy or spacing is unusually large. This is a starting range, not a yield formula.',
+      },
+      {
+        question: 'How much vermicompost for young apple trees?',
+        answer:
+          'Young non-bearing trees generally need 2–4 kg per tree in spring. Keep compost off the trunk and water within 24 hours of mixing.',
+      },
+      {
+        question: 'When is the best time to apply in Himachal apple orchards?',
+        answer:
+          'The main window is April–May before bloom and active flush. A lighter post-harvest dressing helps rebuild organic matter before dormancy. Avoid dumping bags on wet monsoon slopes.',
+      },
+      {
+        question: 'Can I replace all chemical fertiliser with vermicompost in one season?',
+        answer:
+          'Most orchards transition over seasons. Keep a gap of several days from strong fungicides. Use a soil test before cutting basal NPK sharply.',
+      },
+    ],
+    content: `
+      <p class="blog-lead">Start with kilograms per tree, not tonnes per acre copied from a plains wheat field. For Himachal and other North Indian apple blocks, a practical starting range is <strong>2–4 kg for young trees</strong> and <strong>5–8 kg for mature bearing trees</strong>, placed under the drip line before bloom—then a lighter post-harvest pass. These are field starting points from our <a href="/apple-orchards/">apple orchard guide</a>, not laboratory promises.</p>
+
+      <aside class="region-callout region-hp">
+        <span class="region-label">Himachal Pradesh</span>
+        <p><strong>Use this when:</strong> You need a kg-per-tree table by age and a calendar, not a farmer story.<br>
+        <strong>Related:</strong> The <a href="/blogs/hp-apple-farmer-success-satva-vermicompost/">Shimla field guide</a> shows how one block timed the same rates.</p>
+      </aside>
+
+      <h2>Dosage by tree age (starting ranges)</h2>
+      <p>Broadcasting “2 tonnes an acre” on a terraced orchard overdoses some trees and starves others. Dose the tree you can walk around:</p>
+      <ul>
+        <li><strong>Newly planted / first two years:</strong> 2–3 kg per tree, mixed into the basin soil—not piled against the stem.</li>
+        <li><strong>Young non-bearing (roughly 3–5 years):</strong> 2–4 kg per tree in spring as canopy fills.</li>
+        <li><strong>Mature bearing trees:</strong> 5–8 kg per tree under the drip line. A 50 kg bag typically covers about 6–10 mature trees at this range.</li>
+        <li><strong>Old or weak blocks:</strong> Stay in the 5–8 kg band and add a soil test (pH, organic carbon, P, K) before you go heavier.</li>
+      </ul>
+      <p>Adjust for canopy: a crowded high-density row may sit at the low end; a wide traditional tree may sit at the high end. Do not invent a quintal-per-tree “fix” for poor colour—colour also tracks crop load, irrigation, and variety.</p>
+
+      <h2>Where to place it</h2>
+      <p>Work vermicompost into the top 8–10 cm in a ring under the canopy drip line, where feeder roots sit. Keep a clear collar around the trunk so wet compost does not sit on bark. On slopes, a shallow basin or terrace lip matters more than a pretty ring on the downhill side—first monsoon showers will otherwise pull loose material into the drain. Pair with irrigation or a light shower within 24 hours so microbes do not sit dry in hill UV.</p>
+
+      <h2>Timing: pre-bloom and post-harvest</h2>
+      <ol>
+        <li><strong>Pre-bloom (April–May in most HP belts):</strong> This is the main dressing. Trees are leaving dormancy; organic matter and biology should be in the root zone before flowering, not after fruit is set and you are busy with thinning.</li>
+        <li><strong>Light pre fruit-set top-dress:</strong> Useful where last year’s bloom was patchy. Keep this lighter than the spring dose—do not double 5–8 kg in six weeks.</li>
+        <li><strong>Post-harvest:</strong> A lighter pass after picking helps replace organic matter before winter. It is recovery, not a second full spring dose.</li>
+        <li><strong>Skip surface dumps in peak monsoon:</strong> Incorporate before the first strong spells. See <a href="/blogs/preparing-fields-monsoon-organic-manure/">monsoon timing notes</a> if your block sheds water fast.</li>
+      </ol>
+      <p>Upper Kinnaur and late-snow pockets have a shorter spring window. If the basin is still frozen or waterlogged, wait for workable soil—do not bury compost in a mud slurry.</p>
+
+      <h2>What this guide is not</h2>
+      <p>This is not a substitute for a KVK or paid soil test, and it is not a yield-percentage claim. Satva Organics vermicompost supports structure, moisture holding, and nutrient access; fruit grade still depends on pruning, pollination, irrigation, and pest programme. If you are comparing manure types rather than tree rates, read <a href="/blogs/vermicompost-vs-fym-gobar-khad/">vermicompost vs FYM</a>. For a month-by-month orchard and farm view, use the <a href="/blogs/north-india-vermicompost-seasonal-calendar/">seasonal soil recovery calendar</a>.</p>
+
+      <h2>How to order without guessing bag count</h2>
+      <p>Count bearing trees, multiply by 6 kg as a midpoint, then divide by 50. Example: 200 mature trees × 6 kg ≈ 1,200 kg ≈ twenty-four 50 kg bags for the main spring pass—plus a smaller post-harvest lot if you split the programme. Confirm freight for your district on the <a href="/himachal-pradesh/">Himachal supply page</a> or <a href="/contact/">contact</a>.</p>
+
+      <p class="blog-cta"><strong>Need pack and freight for your tree count?</strong> Use the <a href="/apple-orchards/">apple orchard dosage page</a> or <a href="/bulk-vermicompost/">request 50 kg / bulk supply</a>.</p>
+    `,
+  },
+  {
+    title: '50 kg Vermicompost Bags: Buyer Quality Checklist',
+    slug: '50kg-vermicompost-bag-quality-checklist',
+    metaDescription:
+      'What growers, dealers, and FPOs should check in 50 kg vermicompost bags: moisture, sieving, smell, colour, packing, and lot consistency.',
+    author: 'Satva Organics',
+    date: '2026-12-29',
+    updatedDate: UPDATED,
+    tags: ['Bulk Buying', 'Quality Checklist', 'Dealers', '50 kg Bags'],
+    regions: ['HP', 'JK', 'UP'],
+    salesPagePath: '/bulk-vermicompost/',
+    salesCtaLabel: 'Request 50 kg / Bulk Quote',
+    imageUrl: '/assets/blogs/vermicompost_uses_1779045569449.webp',
+    faqs: [
+      {
+        question: 'What should 50 kg vermicompost feel like when you open a bag?',
+        answer:
+          'It should be crumbly and moist, not dripping slurry and not bone-dry dust. A handful should break without a sour or ammonia smell.',
+      },
+      {
+        question: 'Is dark colour enough to prove quality?',
+        answer:
+          'No. Colour helps, but also check sieving, smell, visible plastics or stones, and whether bags from the same lot look consistent.',
+      },
+      {
+        question: 'Should dealers keep a sample from each lot?',
+        answer:
+          'Yes. Keep a labelled handful and the lot/dispatch note. It helps if a farmer queries a later bag from the same consignment.',
+      },
+      {
+        question: 'What is a sensible first order for a new dealer or FPO?',
+        answer:
+          'Start with a trial of 50 kg bags you can store dry, then scale. Use the bulk page for district freight rather than over-ordering into a damp shed.',
+      },
+    ],
+    content: `
+      <p class="blog-lead">Before you lock a 50 kg vermicompost order, open a bag—or insist on a sample—and check moisture, sieving, smell, colour, and packing. Commercial growers, agri dealers, and FPOs lose more money on wet, unsieved, or inconsistent lots than on a slightly higher invoice from a supplier who will say what is in the bag. This checklist is for the <a href="/bulk-vermicompost/">50 kg / bulk buyer</a>, not a lab certificate reprint.</p>
+
+      <aside class="region-callout region-up">
+        <span class="region-label">North India bulk buyers</span>
+        <p><strong>Who this is for:</strong> Orchardists ordering by the pallet, polyhouse clusters, FPOs, and shopkeepers who resell 50 kg bags.<br>
+        <strong>Pair with:</strong> <a href="/quality-lab-reports/">quality &amp; batch notes</a> and <a href="/packaging-sizes/">pack sizes</a>.</p>
+      </aside>
+
+      <h2>1. Moisture: not slurry, not powder</h2>
+      <p>Squeeze a handful. It should hold a crumb, then break. Water running out means anaerobic pockets, extra freight weight, and bags that tear in the godown. Dust that puffs means the lot dried too far—microbes go dormant and the bag sheds on the shop floor. Store guidance is in our <a href="/blogs/vermicompost-storage-moisture-shelf-life/">storage and shelf-life FAQ</a>; do not accept a “it will dry in transit” story for a dripping bag.</p>
+
+      <h2>2. Sieving and contamination</h2>
+      <p>Run a palmful through your fingers. You want a relatively even texture for farm spreading and nursery mixing. Watch for:</p>
+      <ul>
+        <li>Long undecomposed straw or large clods that jam a spinner or look like raw dung.</li>
+        <li>Stones, glass, plastic bits, or nylon from poorly sorted feedstock.</li>
+        <li>Live earthworms in packed bags (a few cocoons can happen; a writhing mass often means unfinished material).</li>
+      </ul>
+      <p>Ask how the lot is screened. You do not need a factory tour, but a supplier who cannot describe sieving is guessing.</p>
+
+      <h2>3. Smell and colour</h2>
+      <p>Mature vermicompost smells earthy, like forest soil after rain. Sour, rotten, or sharp ammonia is a stop sign—put the bag down. Colour is typically dark brown to near-black; pale, yellowish, or greenish material is not “premium.” Colour alone is not proof: cheap fillers can be dyed or mixed. Combine colour with smell, feel, and lot consistency.</p>
+
+      <h2>4. Packing, labels, and lot identity</h2>
+      <p>Check stitch or seal, inner liner if used, and whether bags are UV-exposed on an open truck. A readable lot or packing date lets you match a farmer complaint to a dispatch. Dealers should keep one labelled sample per inbound lot. FPOs ordering for members should note bag count, truck number, and who stored it overnight—most “the compost was bad” fights start as wet storage, not as a mystery in the pit.</p>
+
+      <h2>5. Consistency across the consignment</h2>
+      <p>Open more than one bag—front and back of the truck. If bag 2 is wet sludge and bag 18 is dust, you are buying mixed leftovers. Commercial growers applying by tree or bed need repeatable handfuls. That is also why we talk in <a href="/apple-orchards/">kg-per-tree</a> and polyhouse grams, not “whatever is in this sack.”</p>
+
+      <h2>Questions to send before you pay freight</h2>
+      <ol>
+        <li>Is this the 50 kg woven farm bag or a loose bulk load?</li>
+        <li>Can you share current batch / quality notes for this dispatch?</li>
+        <li>Where should we unload so bags stay dry (see <a href="/dealer-program/">dealer storage expectations</a>)?</li>
+        <li>What is the replacement path if a bag arrives torn or soaked?</li>
+      </ol>
+      <p>Satva Organics packs from Mohali for HP, J&amp;K, UP, Punjab-Haryana, and pan-India wholesale. We would rather quote a realistic MOQ than dump wet bags in a village courtyard. For national volume, see <a href="/pan-india-supply/">pan-India supply</a>.</p>
+
+      <p class="blog-cta"><strong>Ready to order 50 kg bags?</strong> <a href="/bulk-vermicompost/">Request a bulk quote</a> or <a href="/contact/">WhatsApp district, bag count, and crop</a>.</p>
+    `,
+  },
+  {
+    title: 'Polyhouse Tomato & Capsicum Vermicompost Guide',
+    slug: 'polyhouse-tomato-capsicum-vermicompost-guide',
+    metaDescription:
+      'Bed prep, hole rates, and aeration for tomato and capsicum polyhouses in Himachal, Punjab, and Haryana. Practical protected-cultivation doses.',
+    author: 'Satva Organics',
+    date: '2026-12-29',
+    updatedDate: UPDATED,
+    tags: ['Polyhouse', 'Tomato', 'Capsicum', 'Punjab Haryana'],
+    regions: ['HP', 'UP'],
+    salesPagePath: '/polyhouse-farmers/',
+    salesCtaLabel: 'Ask for Polyhouse Crop Guide',
+    imageUrl: '/assets/blogs/vegetable_farming_1778999541645.webp',
+    faqs: [
+      {
+        question: 'How much vermicompost per tomato or capsicum plant in a polyhouse?',
+        answer:
+          'A practical starting point is about 80–100 g in the planting hole at transplant, then a light top-dress every 45–60 days. Scale with bed volume and your soil or media test—not with a yield promise.',
+      },
+      {
+        question: 'Can I put vermicompost in the drip fertigation tank?',
+        answer:
+          'No. Mix it into beds or media. Solids and biology do not belong in drip emitters; they clog lines and do not replace a soluble fertigation plan.',
+      },
+      {
+        question: 'How do I prepare polyhouse beds before transplanting?',
+        answer:
+          'Loosen compacted soil, mix vermicompost into the top 10–15 cm, water, then plant. Do not leave a dry cake on the surface under plastic heat.',
+      },
+      {
+        question: 'Is the open-field vegetable dose the same as polyhouse?',
+        answer:
+          'Open-field beds often use a higher per-acre mix. Protected houses run hotter and drier at the surface—use hole doses plus aeration, and read the vegetable dos and don’ts for field crops.',
+      },
+    ],
+    content: `
+      <p class="blog-lead">In a tomato or capsicum polyhouse, vermicompost belongs in the bed and the planting hole—not in the drip tank. For Himachal valleys and Punjab–Haryana clusters around Mohali, a practical start is <strong>bed mixing before transplant</strong>, then about <strong>80–100 g per planting hole</strong>, with a light repeat every 45–60 days. This protected-cultivation note sits beside our <a href="/polyhouse-farmers/">polyhouse farmers page</a> and the broader <a href="/blogs/vermicompost-vegetable-farming-dos-donts/">vegetable dos and don’ts</a>.</p>
+
+      <div class="region-guide">
+        <aside class="region-callout region-hp">
+          <span class="region-label">Himachal Pradesh</span>
+          <p>Off-season tomato houses: apply on a cool morning; bags in shade. Terraces heat fast under plastic.</p>
+        </aside>
+        <aside class="region-callout region-up">
+          <span class="region-label">Punjab, Haryana &amp; western UP</span>
+          <p>Commercial capsicum and tomato: local 50 kg supply from Mohali; keep a 7–10 day gap from harsh sterilants.</p>
+        </aside>
+      </div>
+
+      <h2>Bed preparation (before transplant)</h2>
+      <p>Polyhouse soil often crusts: repeated irrigation, foot traffic, and plastic heat compact the top layer. Fork or till the bed, then mix vermicompost through the top 10–15 cm so biology sits in the root zone. A field-scale starting band on the <a href="/punjab-haryana/">Punjab &amp; Haryana page</a> is 150–200 kg per acre for vegetables, or about 100 g per hole—scale to your actual bed area rather than copying an open-field tonne rate into a 1,000 m² house. Water the bed after mixing. Dry compost under plastic becomes a hydrophobic crust.</p>
+      <p>If you use cocopeat or soilless media, blend a portion of vermicompost into the media (many nurseries use 20–30% in trays; beds can run leaner). Keep the mix open—vermicompost is not a substitute for drainage holes and slope.</p>
+
+      <h2>Planting-hole and in-crop rates</h2>
+      <ul>
+        <li><strong>Transplant:</strong> 80–100 g in the hole, mixed with native soil so roots do not sit in a dry pellet.</li>
+        <li><strong>In crop:</strong> Light top-dress along the row every 45–60 days, then irrigate. Do not bury a second 100 g against the stem every fortnight.</li>
+        <li><strong>Nursery trays:</strong> 20–30% vermicompost in the media for tomato and capsicum plugs—see also <a href="/nurseries/">nursery supply</a>.</li>
+      </ul>
+      <p>These grams are starting guidance. A long-season cherry tomato on a tall trellis uses more bed volume than a short capsicum flush. Soil-test or media-test before you “double for yield.”</p>
+
+      <h2>Aeration under plastic</h2>
+      <p>Protected cultivation fails when roots sit in a sealed, wet, airless ribbon. Vermicompost helps aggregation, but you still need:</p>
+      <ol>
+        <li>Walkways so workers do not compact planting rows.</li>
+        <li>A chance for the bed surface to dry slightly between irrigations.</li>
+        <li>No same-day mix of strong chemical sterilants with a fresh compost dressing—keep a 7–10 day buffer when chemistry is unavoidable.</li>
+      </ol>
+      <p>If leaves yellow after a heavy wet dressing, check watering and drainage first. More bags will not fix a perched water table in a sunken bed.</p>
+
+      <h2>Cucumber and mixed houses</h2>
+      <p>Cucumber beds follow the same hole-and-aerate logic; they dislike waterlogging even more. Do not run a tomato dose on a cucumber trough that already stays wet. Crop-specific questions go through the <a href="/polyhouse-farmers/">polyhouse crop guide</a> with your district and structure type (fan-pad vs naturally ventilated).</p>
+
+      <h2>Ordering for a house, not a village</h2>
+      <p>Count plants × 100 g for transplant, plus bed mix. Example: 2,000 tomato plants ≈ 200 kg at hole dose—four 50 kg bags—before any in-crop top-dress. Store bags in shade off the floor. <a href="/bulk-vermicompost/">Bulk / 50 kg quotes</a> from Mohali usually beat collecting random open-market sacks of unknown moisture. If you share a house with cucumber, keep the tomato hole-dose on tomato rows only—wet cucumber troughs do not need a second 100 g stacked against the stem.</p>
+
+      <p class="blog-cta"><strong>Planning a tomato or capsicum house?</strong> <a href="/polyhouse-farmers/">Ask for the polyhouse crop guide</a> or <a href="/contact/">send district, crop, and plant count</a>.</p>
+    `,
+  },
+  {
+    title: 'Vermicompost vs FYM (Gobar Khad): Practical Comparison',
+    slug: 'vermicompost-vs-fym-gobar-khad',
+    metaDescription:
+      'Vermicompost vs gobar khad (FYM): nutrient release, weed seeds, moisture holding, and cost for North Indian farms—not an NPK vs urea article.',
+    author: 'Satva Organics',
+    date: '2026-12-29',
+    updatedDate: UPDATED,
+    tags: ['FYM', 'Gobar Khad', 'Soil Health', 'Farm Inputs'],
+    regions: ['HP', 'JK', 'UP'],
+    salesPagePath: '/bulk-vermicompost/',
+    salesCtaLabel: 'Request Bulk Quote',
+    imageUrl: '/assets/blogs/soil_revival_1779045537181.webp',
+    faqs: [
+      {
+        question: 'Is vermicompost the same as gobar khad?',
+        answer:
+          'No. FYM is mixed cattle-shed manure at various stages of rotting. Vermicompost is earthworm-processed, usually finer, more uniform, and packed for handling. They can complement; they are not identical products.',
+      },
+      {
+        question: 'Which has more weed seeds—FYM or vermicompost?',
+        answer:
+          'Poorly composted FYM often carries more viable weed seeds. Well-finished vermicompost is typically lower risk, which matters in polyhouse beds and nursery trays.',
+      },
+      {
+        question: 'Can I stop using FYM completely?',
+        answer:
+          'If you have well-rotted FYM on the farm, it still adds bulk organic matter. Many growers use FYM for volume and vermicompost where uniformity and handling matter—orchards, houses, and purchased bags.',
+      },
+      {
+        question: 'Is this the same as comparing NPK bags to chemicals?',
+        answer:
+          'No. That is a different article. This page compares two organic manures. For bag NPK vs biology, see the NPK versus vermicompost guide.',
+      },
+    ],
+    content: `
+      <p class="blog-lead">Gobar khad (FYM) and vermicompost are both organic manures. They are not the same job. FYM is bulky, variable, and often unfinished; vermicompost is worm-processed, finer, and easier to dose per tree or planting hole. This guide compares <strong>nutrient release, weed seeds, moisture, labour, and rupees</strong> on a North Indian farm. It is <em>not</em> our <a href="/blogs/npk-vermicompost-vs-chemical-fertilizers/">NPK versus chemical fertiliser</a> article—that one is about bag numbers versus soil biology.</p>
+
+      <aside class="region-callout region-hp">
+        <span class="region-label">HP, J&amp;K, UP, Punjab–Haryana</span>
+        <p>Use FYM when you have well-rotted farm supply and tractor time. Use vermicompost when you need a consistent bag for orchards, polyhouses, nurseries, or resale.</p>
+      </aside>
+
+      <h2>Nutrient release and uniformity</h2>
+      <p>Fresh or half-rotted FYM still heats, ties up nitrogen, and varies heap to heap—one corner straw, one corner slurry. Vermicompost has already passed through worms; nutrients are in a more plant-available, slower-than-urea form, with a texture you can actually measure in kilograms. You still will not read a miracle NPK percentage off a handful. What you gain is <em>repeatability</em>: 5–8 kg under an apple drip line means the same handful next year. FYM “two nali per tree” depends on how wet the heap was that morning.</p>
+      <p>For what we check on packed lots, see <a href="/quality-lab-reports/">quality and batch notes</a>. We do not invent lab NPK figures in this comparison.</p>
+
+      <h2>Weed seeds, pathogens, and “raw” smell</h2>
+      <p>Incompletely composted FYM is a classic weed-seed bank—fine in a wheat field you will anyway till, painful in a capsicum house or apple basin you mulch. Mature vermicompost should smell earthy, not of the cattle shed. If a heap still smells sharp or you can pick out recognisable dung pats, it is not a substitute for a finished 50 kg bag. That is also why nursery trays and polyhouse beds in our <a href="/blogs/polyhouse-tomato-capsicum-vermicompost-guide/">tomato &amp; capsicum guide</a> start with screened vermicompost, not roadside gobar.</p>
+
+      <h2>Moisture holding and handling</h2>
+      <p>Both add organic matter that helps soil hold water. FYM at high volume can improve tilth on alluvial UP plots if it is actually rotten. The handling cost is the hidden line: collecting, turning, carting wet tonnes, and arguing with neighbours about whose heap is whose. Packed vermicompost moves as 50 kg units—see <a href="/packaging-sizes/">packaging sizes</a>—which matters when freight is a pickup, not a tractor-trailer of dripping FYM on a hill road.</p>
+
+      <h2>Cost-effectiveness (without fake payback percentages)</h2>
+      <p>FYM looks “free” if you own animals. It is not free once you count labour, land for heaps, nutrient loss from rain on an uncovered pile, and weed time. Purchased vermicompost looks expensive per kilo until you compare <em>applied, usable</em> organic matter in the root zone. A practical split many growers use:</p>
+      <ul>
+        <li><strong>FYM:</strong> bulk soil-building on open fields when the heap is fully rotted.</li>
+        <li><strong>Vermicompost:</strong> precise doses for apple trees, polyhouse holes, nursery media, and bought-in bags when you have no reliable FYM.</li>
+      </ul>
+      <p>Do not pretend a truck of raw slurry equals a pallet of screened vermicompost. Do not pretend bags replace every tonne of well-made farm manure either. Choose by crop value and how tightly you must control weeds and moisture.</p>
+
+      <h2>When to buy bags instead of waiting on the heap</h2>
+      <p>Pre-bloom apple windows and polyhouse transplant weeks do not wait for a heap to “finish next month.” If your FYM is not dark, crumbly, and cool, buy a known lot for that window and keep turning the heap for later field use. Order through <a href="/bulk-vermicompost/">bulk supply</a> so bag count matches trees or beds.</p>
+
+      <p class="blog-cta"><strong>Need a consistent bag, not a mystery heap?</strong> <a href="/bulk-vermicompost/">Request a bulk quote</a> or <a href="/quality-lab-reports/">ask what the current lot looks like</a>.</p>
+    `,
+  },
+  {
+    title: 'Vermicompost Storage, Moisture, Smell & Shelf Life',
+    slug: 'vermicompost-storage-moisture-shelf-life',
+    metaDescription:
+      'How to store 50 kg vermicompost bags on farms and in dealer godowns: shade, moisture, smell checks, shelf life, and what to do with opened stock.',
+    author: 'Satva Organics',
+    date: '2026-12-29',
+    updatedDate: UPDATED,
+    tags: ['Storage', 'Moisture', 'Dealers', 'Farm FAQ'],
+    regions: ['HP', 'JK', 'UP'],
+    salesPagePath: '/packaging-sizes/',
+    salesCtaLabel: 'Ask Price for Your Quantity',
+    imageUrl: '/assets/blogs/microbial_fertilizer_1778999588534.webp',
+    faqs: [
+      {
+        question: 'How long can a sealed 50 kg vermicompost bag sit in a godown?',
+        answer:
+          'Use it within the coming season if you can. Sealed bags in a dry, shaded, ventilated stack keep longer than opened stock. If smell turns sour or the bag is waterlogged, do not sell it as premium.',
+      },
+      {
+        question: 'Where should farm bags be kept?',
+        answer:
+          'On a dry pallet or raised planks, in shade, away from standing water and direct sun. Do not store against a leaking tin roof or on bare monsoon soil.',
+      },
+      {
+        question: 'The bag smells like ammonia. Is it still good?',
+        answer:
+          'A sharp ammonia or rotten smell means anaerobic, unfinished, or wet-spoiled material. Earthy forest-soil smell is what you want. When in doubt, stop distribution and talk to the supplier.',
+      },
+      {
+        question: 'Can I leave opened bags in the orchard overnight?',
+        answer:
+          'Cover them. Hill UV and drying winds kill the living fraction quickly, and rain on an open mouth makes slurry. Finish opened bags first.',
+      },
+    ],
+    content: `
+      <p class="blog-lead">Vermicompost is a living, moist product in a bag—not urea. On a Himachal terrace road or in a Punjab dealer godown, storage decides whether the farmer gets crumbly earth or a sour brick. Keep <strong>50 kg bags dry, shaded, off the floor, and closed</strong>. This FAQ is the farm and warehouse companion to <a href="/packaging-sizes/">pack sizes</a> and the <a href="/blogs/50kg-vermicompost-bag-quality-checklist/">50 kg quality checklist</a>.</p>
+
+      <aside class="region-callout region-hp">
+        <span class="region-label">Farms and dealer sheds</span>
+        <p><strong>Rule of thumb:</strong> treat bags like seed, not like stone ballast. Sun, puddles, and punctures cost more than one extra tarpaulin.</p>
+      </aside>
+
+      <h2>Moisture: the band you can feel</h2>
+      <p>Good stock feels like a squeezed sponge that still crumbles. Too wet: bags gain weight, stack leans, stitch splits, and anaerobic smell starts. Too dry: dust, hydrophobic lumps, and biology that will not wake until you irrigate well after application. Do not “re-wet” a dusty bag with a hose in the shed—you will create wet skins and dry cores. Mix at the field with irrigation instead.</p>
+
+      <h2>Shade, stacking, and floors</h2>
+      <ol>
+        <li>Raise bags on pallets, bricks, or wooden planks. Bare soil wicks monsoon moisture into the bottom layer.</li>
+        <li>Keep a gap from walls so air moves. Do not build a sealed plastic coffin around living compost unless you like condensation.</li>
+        <li>Direct sun on black woven bags cooks the outer layer. Hill UV is harsher than a plains shop awning.</li>
+        <li>Stack stable heights only. A fallen pallet of 50 kg bags injures people and bursts lots you then cannot trace.</li>
+      </ol>
+      <p>Dealers applying to the <a href="/dealer-program/">Satva dealer programme</a> should have at least this much dry space before a trial dispatch. FPOs collecting for members need a named store-in-charge, not a night on the mandi platform.</p>
+
+      <h2>Smell and what it is telling you</h2>
+      <p>Earthy / forest floor: proceed. Sour pickle, rotten eggs, or ammonia: stop. Those smells mean oxygen ran out or the material was never finished. Do not perfume it with chemical scent and sell it. Isolate the lot, photograph bags and labels, and contact the supplier with the dispatch note. Our <a href="/quality-lab-reports/">quality page</a> explains what we are willing to document; it does not replace your nose on receiving day.</p>
+
+      <h2>Shelf life in plain language</h2>
+      <p>There is no magic “expires on” date that turns compost into poison at midnight. Biology slowly declines in storage, especially if bags heat, dry, or wet. Plan to <strong>apply within the season you bought for</strong>. Carrying a pallet through two monsoons in a leaking shed is how “the brand failed” stories start. Rotate first-in, first-out. Opened bags go to the field before sealed ones.</p>
+      <p>If you must hold stock for a dealer shelf, inspect monthly: moisture feel, smell, pest chew, and UV fade. Replace damaged bags; do not stitch a wet tear and hope.</p>
+
+      <h2>Opened bags on the farm</h2>
+      <p>After weighing a tree dose, roll the mouth closed, keep it in shade, and finish the bag within days. Do not leave a half bag on the orchard road “for tomorrow” in June. If rain is coming, move bags under cover the same afternoon you offload—see also <a href="/blogs/preparing-fields-monsoon-organic-manure/">monsoon prep</a>.</p>
+      <p>Household 1 kg packs follow the same logic at smaller scale: cool, dry, closed. For pack choice, use <a href="/packaging-sizes/">1 kg vs 50 kg vs bulk</a>.</p>
+
+      <p class="blog-cta"><strong>Ordering bags you can actually store?</strong> <a href="/packaging-sizes/">Ask price for your quantity</a> or <a href="/contact/">tell us district and shed type</a>.</p>
+    `,
+  },
+  {
+    title: 'North India Vermicompost Seasonal Calendar',
+    slug: 'north-india-vermicompost-seasonal-calendar',
+    metaDescription:
+      'Pre-bloom, monsoon, and post-harvest vermicompost calendar for North Indian orchards and farms—Himachal apples, Punjab–Haryana fields, and UP vegetables.',
+    author: 'Satva Organics',
+    date: '2026-12-29',
+    updatedDate: UPDATED,
+    tags: ['Seasonal Calendar', 'Orchards', 'Soil Recovery', 'North India'],
+    regions: ['HP', 'JK', 'UP'],
+    salesPagePath: '/bulk-vermicompost/',
+    salesCtaLabel: 'Request Bulk Quote',
+    imageUrl: '/assets/blogs/monsoon_preparation_1778999573438.webp',
+    faqs: [
+      {
+        question: 'What is the single most important vermicompost window for apple orchards?',
+        answer:
+          'Pre-bloom spring (April–May in most Himachal belts): get the main kg-per-tree dose into the drip line before flowering, then irrigate.',
+      },
+      {
+        question: 'Should I apply vermicompost during heavy monsoon?',
+        answer:
+          'Incorporate before the first strong rains. Surface dumping in a downpour wastes material. After a break in rain, you can still mix into beds that are workable—not soup.',
+      },
+      {
+        question: 'When do Punjab and Haryana wheat–rice farms apply?',
+        answer:
+          'Basal, before sowing or transplant, is the usual slot—wheat before sowing, paddy before transplant. Do not wait until the crop is already tillering to sprinkle a token bag.',
+      },
+      {
+        question: 'How does this differ from the post-Holi revival article?',
+        answer:
+          'Post-Holi revival is one rabi-harvest window. This calendar covers pre-bloom, monsoon, and post-harvest across orchard and field crops for the whole year.',
+      },
+    ],
+    content: `
+      <p class="blog-lead">Three windows do most of the work: <strong>pre-bloom / basal, monsoon incorporation, and post-harvest recovery</strong>. Miss those and you will sprinkle bags at the wrong time and blame the product. This calendar is for North Indian growers—Himachal orchards, Punjab–Haryana rotations, UP vegetables—not a promise that any month “doubles yield.” Pair it with crop pages; do not treat it as a substitute for a soil test.</p>
+
+      <div class="region-guide">
+        <aside class="region-callout region-hp">
+          <span class="region-label">Himachal &amp; J&amp;K orchards</span>
+          <p>Main dose April–May; light post-harvest; keep monsoon bags incorporated, not dumped on terraces.</p>
+        </aside>
+        <aside class="region-callout region-up">
+          <span class="region-label">Punjab, Haryana, UP fields</span>
+          <p>Basal before wheat, paddy, or vegetable transplant; recovery after rabi pull.</p>
+        </aside>
+      </div>
+
+      <h2>Window 1 — Pre-bloom and basal (late winter to spring)</h2>
+      <p><strong>Apple and stone fruit:</strong> April–May is the workhorse. Use the kg-per-tree table in the <a href="/blogs/apple-orchard-vermicompost-dosage-timing/">dosage and timing guide</a> and the <a href="/apple-orchards/">orchard sales page</a>. Upper elevations wait until basins are workable.</p>
+      <p><strong>Polyhouse tomato / capsicum:</strong> Mix beds 1–2 weeks before transplant, then hole-dose at planting—see the <a href="/blogs/polyhouse-tomato-capsicum-vermicompost-guide/">polyhouse guide</a>.</p>
+      <p><strong>Wheat and mustard (Punjab–Haryana, western UP):</strong> Broadcast and incorporate before sowing. The <a href="/punjab-haryana/">Punjab &amp; Haryana page</a> lists 200–250 kg/acre as a wheat starting band—guidance, not a government order.</p>
+      <p>Order bags <em>before</em> this window. Spring freight jams are real; a pallet that arrives after bloom is a post-harvest pallet.</p>
+
+      <h2>Window 2 — Monsoon (June–September)</h2>
+      <p>Goal: nutrients and organic matter in the soil, not in the nala. Incorporate 2–7 days before the first strong spell where you can; on orchards, that often means finishing spring work on time rather than inventing a July dump. During monsoon:</p>
+      <ul>
+        <li>Do not store bags on terrace edges (see <a href="/blogs/vermicompost-storage-moisture-shelf-life/">storage FAQ</a>).</li>
+        <li>Do not surface-apply on the eve of a cloudburst.</li>
+        <li>Vegetable beds that can still be forked after a break in rain can take a light mix; soup-wet beds cannot.</li>
+      </ul>
+      <p>Detail lives in <a href="/blogs/preparing-fields-monsoon-organic-manure/">five monsoon hacks</a>. This calendar only marks the season so you do not skip ordering until August.</p>
+
+      <h2>Window 3 — Post-harvest and rabi pull</h2>
+      <p><strong>Apple:</strong> After picking, a lighter drip-line dressing rebuilds organic matter heading into dormancy. It is not a second full 5–8 kg if you already applied in April—stay lighter unless a soil test says the block is carbon-starved.</p>
+      <p><strong>Wheat / potato / vegetable pull (often around Holi in the plains):</strong> Clear residue, mix vermicompost, irrigate or wait for a light rain. The dedicated walkthrough is <a href="/blogs/post-holi-soil-revival-vermicompost/">post-Holi soil revival</a>—one window inside this year-round view.</p>
+      <p><strong>Paddy:</strong> Basal before transplant is primary; do not expect a late top-dress on standing water to behave like orchard drip-line placement.</p>
+
+      <h2>A one-page year (no app required)</h2>
+      <ol>
+        <li><strong>Jan–Mar:</strong> Soil test, count trees/beds, place bag orders, store dry.</li>
+        <li><strong>Apr–May:</strong> Orchard main dose; polyhouse bed prep; summer vegetable transplant mix.</li>
+        <li><strong>Jun–Sep:</strong> Protect stocks; incorporate, don’t dump; watch drainage.</li>
+        <li><strong>Oct–Dec:</strong> Post-harvest orchard pass; rabi basal where still due; plan next spring count.</li>
+      </ol>
+      <p>Saffron beds, sugarcane, and nurseries have their own articles—this calendar will not ram a tomato hole-dose onto a kesar bed. Pick the crop guide, then slot it into these three windows. If two windows collide (late apple harvest and early wheat sowing on the same family farm), finish the orchard lighter pass first, then move the wheat basal—do not dump both jobs as one “festival bag.” Write the month on the pallet when it arrives so the next person does not open monsoon storage in January.</p>
+
+      <p class="blog-cta"><strong>Time your next pallet to the window, not the festival.</strong> <a href="/bulk-vermicompost/">Request bulk quote</a> or <a href="/contact/">send crop, district, and month</a>.</p>
     `,
   },
 ];
