@@ -1,0 +1,3 @@
+# Cloudflare Pages path redirects (relative paths only).
+# Configure www.satvaorganic.org -> https://satvaorganic.org in Cloudflare Redirect Rules.
+/hi /hi/ 301

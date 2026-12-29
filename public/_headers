@@ -1,0 +1,40 @@
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/chunk-*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/main-*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/polyfills-*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/styles-*.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/hi/chunk-*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/hi/main-*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/hi/polyfills-*.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/hi/styles-*.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*
+  Cache-Control: public, max-age=2592000
+
+/hi/assets/*
+  Cache-Control: public, max-age=2592000
+
+/sitemap.xml
+  Cache-Control: public, max-age=3600
+
+/robots.txt
+  Cache-Control: public, max-age=3600
