@@ -71,7 +71,7 @@
     ],
     "cta": { "title": "Apply for Dealer Program", "description": "WhatsApp your city, business type, and districts you cover." },
     "seo": {
-      "title": "Satva Dealer Program - Vermicompost Distributor & Agri Retailer Partnership",
+      "title": "Satva Dealer Program | Vermicompost Distributors",
       "description": "Partner with Satva as a vermicompost dealer or distributor. Suitable for agri-input shops, nursery stockists, orchard-input dealers, and district partners."
     },
     "schemaDescription": "Dealer and distributor partnership programme for Satva Organics vermicompost.",
@@ -82,8 +82,8 @@
     "productCta": "डीलर प्रोग्राम के लिए आवेदन",
     "whatsappCta": "व्हाट्सप्प पर आवेदन",
     "badge": "डीलर प्रोग्राम",
-    "heroTitle": "सत्व डीलर प्रोग्राम — वर्मीकम्पोस्ट वितरक साझेदारी",
-    "heroLead": "जिला डीलर, एग्री इनपुट दुकान, नर्सरी स्टॉकिस्ट या बागान इनपुट रिटेलर के रूप में सत्व के साथ जुड़ें।",
+    "heroTitle": "सत्वा डीलर प्रोग्राम — वर्मीकम्पोस्ट वितरक साझेदारी",
+    "heroLead": "जिला डीलर, एग्री इनपुट दुकान, नर्सरी स्टॉकिस्ट या बागान इनपुट रिटेलर के रूप में सत्वा के साथ जुड़ें।",
     "sectionsBeforeTable": [
       {
         "title": "कौन आवेदन करे",
@@ -93,7 +93,7 @@
         ]
       },
       {
-        "title": "सत्व क्या देता है",
+        "title": "सत्वा क्या देता है",
         "paragraphs": ["सुसंगत गुणवत्ता, 50 किलो बैग, फसल गाइड और सीधा संपर्क।"]
       }
     ],
@@ -132,10 +132,10 @@
     ],
     "cta": { "title": "डीलर आवेदन", "description": "शहर और क्षेत्र व्हाट्सप्प करें।" },
     "seo": {
-      "title": "सत्व डीलर प्रोग्राम | वर्मीकम्पोस्ट वितरक",
-      "description": "एग्री दुकान, नर्सरी स्टॉकिस्ट और जिला वितरक के लिए सत्व साझेदारी।"
+      "title": "सत्वा डीलर प्रोग्राम | वर्मीकम्पोस्ट वितरक",
+      "description": "एग्री इनपुट दुकान, नर्सरी स्टॉकिस्ट और जिला वितरकों के लिए सत्वा ऑर्गेनिक्स डीलर प्रोग्राम। क्षेत्र, मार्जिन और थोक सप्लाई के लिए आवेदन करें।"
     },
-    "schemaDescription": "सत्व वर्मीकम्पोस्ट डीलर कार्यक्रम।",
+    "schemaDescription": "सत्वा वर्मीकम्पोस्ट डीलर कार्यक्रम।",
     "areaServed": ["India"],
     "breadcrumbName": "डीलर प्रोग्राम"
   }

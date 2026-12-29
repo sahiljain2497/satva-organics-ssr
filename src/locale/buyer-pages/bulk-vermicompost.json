@@ -68,11 +68,11 @@
       { "path": "/pan-india-supply", "label": "Pan-India Wholesale" },
       { "path": "/packaging-sizes", "label": "Pack Sizes" },
       { "path": "/quality-lab-reports", "label": "Quality & Lab Reports" },
-      { "path": "/dealer-program", "label": "Dealer Program" }
+      { "path": "/blogs/vermicompost-uses-farmers-guide/", "label": "10 Vermicompost Uses" }
     ],
     "cta": { "title": "Request a Bulk Quote", "description": "Tell us your district, quantity range, and crop—we usually reply within 2 hours." },
     "seo": {
-      "title": "Bulk Vermicompost Supplier - 50 kg Bags for Farmers & Dealers | Satva",
+      "title": "Bulk Vermicompost | 50 kg Bags for Farmers",
       "description": "Buy bulk vermicompost and 50 kg farmer bags from Satva Organics. Suitable for orchards, nurseries, polyhouse growers, agri dealers, and large farms."
     },
     "schemaDescription": "Bulk vermicompost and 50 kg bag supplier for farms, nurseries, and agri dealers in India.",
@@ -84,12 +84,12 @@
     "whatsappCta": "थोक कोट के लिए व्हाट्सप्प करें",
     "badge": "थोक सप्लाई",
     "heroTitle": "थोक वर्मीकम्पोस्ट सप्लायर — किसानों और डीलरों के लिए 50 किलो बैग",
-    "heroLead": "सत्व ऑर्गेनिक्स सेब बागान, पॉलीहाउस, नर्सरी, एग्री डीलर, FPO और संस्थागत खरीदारों के लिए 50 किलो बैग और थोक मात्रा में प्रीमियम वर्मीकम्पोस्ट सप्लाई करता है।",
+    "heroLead": "सत्वा ऑर्गेनिक्स सेब बागान, पॉलीहाउस, नर्सरी, एग्री डीलर, FPO और संस्थागत खरीदारों के लिए 50 किलो बैग और थोक मात्रा में प्रीमियम वर्मीकम्पोस्ट सप्लाई करता है।",
     "sectionsBeforeTable": [
       {
         "title": "थोक वर्मीकम्पोस्ट किसके लिए",
         "paragraphs": [
-          "थोक खरीदारों को सुसंगत गुणवत्ता, साफ पैकेजिंग और भरोसेमंद दोहराई आपूर्ति चाहिए। सत्व बागान, नर्सरी, पॉलीहाउस, एग्री रिटेलर, सहकारी और वितरकों की सेवा करता है।",
+          "थोक खरीदारों को सुसंगत गुणवत्ता, साफ पैकेजिंग और भरोसेमंद दोहराई आपूर्ति चाहिए। सत्वा बागान, नर्सरी, पॉलीहाउस, एग्री रिटेलर, सहकारी और वितरकों की सेवा करता है।",
           "हमारा वर्मीकम्पोस्ट लाभकारी सूक्ष्मजीवों और वनस्पति अर्क से समृद्ध है। हर बैच पका, छाना और पैक किया जाता है।"
         ]
       },
@@ -141,19 +141,19 @@
       },
       {
         "question": "पकापन कैसे जाँचें?",
-        "answer": "सत्व बैच पैकिंग से पहले पकाए और छाने जाते हैं। अनुरोध पर गुणवत्ता दस्तावेज़ साझा कर सकते हैं।"
+        "answer": "सत्वा बैच पैकिंग से पहले पकाए और छाने जाते हैं। अनुरोध पर गुणवत्ता दस्तावेज़ साझा कर सकते हैं।"
       }
     ],
     "links": [
       { "path": "/pan-india-supply", "label": "पैन-इंडिया थोक" },
       { "path": "/packaging-sizes", "label": "पैक साइज़" },
       { "path": "/quality-lab-reports", "label": "गुणवत्ता रिपोर्ट" },
-      { "path": "/dealer-program", "label": "डीलर प्रोग्राम" }
+      { "path": "/blogs/vermicompost-uses-farmers-guide/", "label": "10 वर्मीकंपोस्ट उपयोग" }
     ],
     "cta": { "title": "थोक कोट माँगें", "description": "जिला, मात्रा और फसल बताएँ—आमतौर पर 2 घंटे में जवाब।" },
     "seo": {
-      "title": "थोक वर्मीकम्पोस्ट सप्लायर - 50 किलो बैग | सत्व ऑर्गेनिक्स",
-      "description": "सत्व से थोक वर्मीकम्पोस्ट और 50 किलो बैग खरीदें। बागान, नर्सरी, पॉलीहाउस और एग्री डीलर के लिए उपयुक्त।"
+      "title": "थोक वर्मीकम्पोस्ट सप्लायर - 50 किलो बैग | सत्वा ऑर्गेनिक्स",
+      "description": "सत्वा से थोक वर्मीकम्पोस्ट और 50 किलो बैग खरीदें। बागान, नर्सरी, पॉलीहाउस और एग्री डीलर के लिए उपयुक्त।"
     },
     "schemaDescription": "भारत में खेत, नर्सरी और एग्री डीलर के लिए थोक वर्मीकम्पोस्ट सप्लायर।",
     "areaServed": ["India"],

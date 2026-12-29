@@ -45,7 +45,7 @@ export class Contact {
     const isHi = this.locale.isHindi;
     this.seo.setPageSeo({
       title: isHi
-        ? 'सत्वा ऑर्गेनिक्स से संपर्क करें – थोक वर्मीकम्पोस्ट और डीलर पूछताछ'
+        ? 'सत्वा ऑर्गेनिक्स से संपर्क – थोक वर्मीकम्पोस्ट और डीलर'
         : 'Contact Satva Organics - Bulk Vermicompost & Dealer Enquiries',
       description: isHi
         ? 'थोक वर्मीकम्पोस्ट, फसल-वार खुराक मार्गदर्शन, 50 किग्रा बैग, नर्सरी सप्लाई और डीलरशिप के लिए सत्वा ऑर्गेनिक्स (मोहाली) से संपर्क करें। कॉल करें: +91 93400 00099।'

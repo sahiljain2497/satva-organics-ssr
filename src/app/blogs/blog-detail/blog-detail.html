@@ -37,7 +37,7 @@
         }
         @if (blog.salesPagePath && blog.salesCtaLabel) {
           <div class="blog-sales-cta card">
-            <p>Need crop-wise guidance or bulk supply?</p>
+            <p i18n="@@blogs.salesCta">Need crop-wise guidance or bulk supply?</p>
             <a [routerLink]="blog.salesPagePath" class="btn btn-primary">{{
               blog.salesCtaLabel
             }}</a>

@@ -59,7 +59,7 @@
     "links": [
       { "path": "/bulk-vermicompost", "label": "Bulk Supply" },
       { "path": "/quality-lab-reports", "label": "Quality" },
-      { "path": "/apple-orchards", "label": "Apple Orchards" },
+      { "path": "/blogs/lucknow-home-garden-diy-vermicompost/", "label": "Home Garden DIY Guide" },
       { "path": "/contact", "label": "Contact" }
     ],
     "cta": { "title": "Ask Price for Your Quantity", "description": "Tell us pack size, district, and crop—we reply quickly on WhatsApp." },
@@ -115,15 +115,15 @@
     "links": [
       { "path": "/bulk-vermicompost", "label": "थोक" },
       { "path": "/quality-lab-reports", "label": "गुणवत्ता" },
-      { "path": "/apple-orchards", "label": "सेब बागान" },
+      { "path": "/blogs/lucknow-home-garden-diy-vermicompost/", "label": "होम गार्डन DIY गाइड" },
       { "path": "/contact", "label": "संपर्क" }
     ],
     "cta": { "title": "कीमत पूछें", "description": "पैक, जिला, फसल व्हाट्सप्प करें।" },
     "seo": {
-      "title": "वर्मीकम्पोस्ट पैक साइज़ | सत्व",
-      "description": "1 किलो, 50 किलो और थोक पैकेजिंग विकल्प।"
+      "title": "वर्मीकम्पोस्ट पैक साइज़ | सत्वा ऑर्गेनिक्स",
+      "description": "1 किलो, 50 किलो और थोक वर्मीकम्पोस्ट पैक—होम गार्डन, नर्सरी, बागान और डीलरों के लिए सत्वा ऑर्गेनिक्स। मात्रा के अनुसार कीमत पूछें।"
     },
-    "schemaDescription": "सत्व वर्मीकम्पोस्ट पैकेजिंग विकल्प।",
+    "schemaDescription": "सत्वा वर्मीकम्पोस्ट पैकेजिंग विकल्प।",
     "areaServed": ["India"],
     "breadcrumbName": "पैकेजिंग"
   }

@@ -72,7 +72,7 @@
     "placeholder.message": "Quantity, crop, or question...",
     "form.send_btn": "Send Message (WhatsApp)",
     "hero.badge": "India's Most Advanced Formulation",
-    "hero.title": " Pure Soil. Powerful Roots. Profitable Farming. ",
+    "hero.title": " Pure Vermicompost. Stronger Orchards. Profitable Farming. ",
     "hero.subtitle": " Premium-quality vermicompost enriched with scientifically selected botanical extracts and beneficial microbial consortia. Designed specifically for Indian soil conditions to maximize yield. ",
     "hero.cta_partner": "Partner With Us",
     "hero.cta_products": "View Products",
@@ -158,6 +158,7 @@
     "blogs.readMore": "Read Full Story →",
     "blogs.back": "← Back to Blogs",
     "blogs.by": "By",
-    "blogs.faqs": "Frequently Asked Questions"
+    "blogs.faqs": "Frequently Asked Questions",
+    "blogs.salesCta": "Need crop-wise guidance or bulk supply?"
   }
 }
