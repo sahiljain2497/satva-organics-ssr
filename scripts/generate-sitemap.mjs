@@ -18,15 +18,25 @@ const CORE_ROUTES = [
 /** lastmod for regional / supply pages (update when those pages change materially). */
 const REGIONAL_LASTMOD = '2026-05-17';
 
+/** lastmod for buyer pages (stable; bump when buyer JSON content changes). */
+const BUYER_LASTMOD = '2026-05-17';
+
+const HREFLANG_TAGS = [
+  { hreflang: 'en-IN', locale: 'en' },
+  { hreflang: 'en', locale: 'en' },
+  { hreflang: 'hi-IN', locale: 'hi' },
+  { hreflang: 'hi', locale: 'hi' },
+  { hreflang: 'x-default', locale: 'en' },
+];
+
 /** Read buyer, state, and pan-India paths from app.routes.ts so sitemap stays in sync. */
 function loadAppRoutePaths() {
   const routesPath = path.join(projectRoot, 'src/app/app.routes.ts');
   const content = fs.readFileSync(routesPath, 'utf8');
-  const buyerLastmod = toLastmod(new Date());
   const routes = [];
 
   for (const match of content.matchAll(/buyerPageRoute\('([^']+)'\)/g)) {
-    routes.push({ path: `/${match[1]}`, lastmod: buyerLastmod });
+    routes.push({ path: `/${match[1]}`, lastmod: BUYER_LASTMOD });
   }
 
   for (const match of content.matchAll(/statePageRoute\('([^']+)'\)/g)) {
@@ -64,13 +74,18 @@ function toLastmod(value) {
   return d.toISOString().slice(0, 10);
 }
 
+function withTrailingSlash(pathname) {
+  if (pathname === '/' || pathname.endsWith('/')) return pathname;
+  return `${pathname}/`;
+}
+
 function buildLocaleUrls(routePath) {
-  const normalizedPath = routePath === '/' ? '/' : routePath;
+  const normalizedPath = withTrailingSlash(routePath === '/' ? '/' : routePath);
   const enPath = normalizedPath;
   const hiPath = normalizedPath === '/' ? '/hi/' : `/hi${normalizedPath}`;
 
   return {
-    en: `${SITE_URL}${enPath === '/' ? '/' : enPath}`,
+    en: `${SITE_URL}${enPath}`,
     hi: `${SITE_URL}${hiPath}`,
   };
 }
@@ -129,7 +144,7 @@ function main() {
   for (const blog of BLOGS_EN ?? []) {
     if (!blog?.slug) continue;
     const alternates = buildLocaleUrls(`/blogs/${blog.slug}`);
-    const lastmod = toLastmod(blog.date);
+    const lastmod = toLastmod(blog.updatedDate || blog.date);
 
     urls.push({
       loc: alternates.en,
@@ -159,16 +174,10 @@ function main() {
       .map((u) => {
         const lastmod = u.lastmod ? `<lastmod>${safeXml(u.lastmod)}</lastmod>` : '';
         const alternates = u.alternates
-          ? [
-              ['en', u.alternates.en],
-              ['hi', u.alternates.hi],
-              ['x-default', u.alternates.en],
-            ]
-              .map(
-                ([hreflang, href]) =>
-                  `<xhtml:link rel="alternate" hreflang="${safeXml(hreflang)}" href="${safeXml(href)}" />`,
-              )
-              .join('')
+          ? HREFLANG_TAGS.map(({ hreflang, locale }) => {
+              const href = locale === 'hi' ? u.alternates.hi : u.alternates.en;
+              return `<xhtml:link rel="alternate" hreflang="${safeXml(hreflang)}" href="${safeXml(href)}" />`;
+            }).join('')
           : '';
         return `  <url><loc>${safeXml(u.loc)}</loc>${alternates}${lastmod}</url>`;
       })

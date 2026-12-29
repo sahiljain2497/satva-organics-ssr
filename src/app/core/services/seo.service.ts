@@ -3,6 +3,7 @@ import { Injectable, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 
 import { DEFAULT_OG_IMAGE, SITE_URL } from '../constants/seo.constants';
+import { HREFLANG_TAGS } from '../utils/locale-url';
 import { LocaleService } from './locale.service';
 
 export interface PageSeo {
@@ -22,7 +23,7 @@ export class SeoService {
   private static readonly JSON_LD_ID_PREFIX = 'satva-jsonld';
 
   /** Runs during SSR and in the browser so crawlers receive full meta tags. */
-  setPageSeo({ title, description, canonicalUrl, imageUrl }: PageSeo): void {
+  setPageSeo({ title, description, imageUrl }: PageSeo): void {
     this.title.setTitle(title);
     this.meta.updateTag({ name: 'description', content: description });
     this.meta.updateTag({ property: 'og:title', content: title });
@@ -39,7 +40,7 @@ export class SeoService {
     const pageUrl = this.locale.isHindi ? hi : en;
 
     this.meta.updateTag({ property: 'og:url', content: pageUrl });
-    this.setCanonical(this.locale.isHindi ? pageUrl : (canonicalUrl ?? pageUrl));
+    this.setCanonical(pageUrl);
     this.setHtmlLang(this.locale.getHtmlLang());
     this.setHreflangAlternates(en, hi);
   }
@@ -80,9 +81,9 @@ export class SeoService {
   }
 
   private setHreflangAlternates(enUrl: string, hiUrl: string): void {
-    this.upsertLink('alternate', 'en', enUrl);
-    this.upsertLink('alternate', 'hi', hiUrl);
-    this.upsertLink('alternate', 'x-default', enUrl);
+    for (const { hreflang, locale } of HREFLANG_TAGS) {
+      this.upsertLink('alternate', hreflang, locale === 'hi' ? hiUrl : enUrl);
+    }
   }
 
   private upsertLink(rel: string, hreflang: string, href: string): void {

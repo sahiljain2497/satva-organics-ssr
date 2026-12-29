@@ -44,10 +44,13 @@ export class PanIndiaSupply {
         description: this.content.schemaDescription,
         areaServed: this.content.areaServed,
       }),
-      breadcrumbSchema([
-        { name: this.locale.isHindi ? 'होम' : 'Home', path: '/' },
-        { name: this.content.breadcrumbName, path: '/pan-india-supply' },
-      ]),
+      breadcrumbSchema(
+        [
+          { name: this.locale.isHindi ? 'होम' : 'Home', path: '/' },
+          { name: this.content.breadcrumbName, path: '/pan-india-supply' },
+        ],
+        this.locale.isHindi,
+      ),
       faqPageSchema(this.content.faqs),
     ]);
   }

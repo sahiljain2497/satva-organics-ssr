@@ -198,6 +198,39 @@
     margin-bottom: 0.5rem;
 }
 
+.blog-faqs {
+    margin-top: 2.5rem;
+    padding-top: 0.5rem;
+}
+
+.blog-faqs h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.25rem;
+    color: var(--primary-dark);
+}
+
+.blog-faqs .faq-item {
+    border-bottom: 1px solid var(--border, #e2e8f0);
+    padding: 1rem 0;
+}
+
+.blog-faqs .faq-item:last-child {
+    border-bottom: none;
+}
+
+.blog-faqs .faq-question {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem;
+    color: var(--text, #1a202c);
+}
+
+.blog-faqs .faq-answer {
+    color: var(--text-light, #4a5568);
+    margin: 0;
+    line-height: 1.6;
+}
+
 @media (max-width: 768px) {
     .blog-title {
         font-size: 2rem;

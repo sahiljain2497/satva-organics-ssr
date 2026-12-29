@@ -125,7 +125,7 @@
 
     <div class="state-links">
       @for (link of content.links; track link.path) {
-        <a [routerLink]="locale.localPath(link.path)" class="btn btn-outline">{{ link.label }}</a>
+        <a [routerLink]="link.path" class="btn btn-outline">{{ link.label }}</a>
       }
     </div>
   </div>

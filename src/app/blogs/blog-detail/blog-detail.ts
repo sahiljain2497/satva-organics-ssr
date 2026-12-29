@@ -50,13 +50,17 @@ export class BlogDetail implements OnInit {
             canonicalUrl,
             imageUrl,
           });
+          const isHi = this.locale.isHindi;
           const jsonLd: object[] = [
-            blogPostingSchema(this.blog),
-            breadcrumbSchema([
-              { name: 'Home', path: '/' },
-              { name: 'Blog', path: '/blogs' },
-              { name: this.blog.title, path: `/blogs/${this.blog.slug}` },
-            ]),
+            blogPostingSchema(this.blog, isHi),
+            breadcrumbSchema(
+              [
+                { name: isHi ? 'होम' : 'Home', path: '/' },
+                { name: isHi ? 'ब्लॉग' : 'Blog', path: '/blogs' },
+                { name: this.blog.title, path: `/blogs/${this.blog.slug}` },
+              ],
+              isHi,
+            ),
           ];
           if (this.blog.faqs?.length) {
             jsonLd.push(faqPageSchema(this.blog.faqs));

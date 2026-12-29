@@ -34,10 +34,13 @@ export class Blogs {
       canonicalUrl: `${SITE_URL}/blogs`,
     });
     this.seo.injectJsonLd(
-      breadcrumbSchema([
-        { name: 'Home', path: '/' },
-        { name: 'Blog', path: '/blogs' },
-      ]),
+      breadcrumbSchema(
+        [
+          { name: isHi ? 'होम' : 'Home', path: '/' },
+          { name: isHi ? 'ब्लॉग' : 'Blog', path: '/blogs' },
+        ],
+        isHi,
+      ),
     );
   }
 }

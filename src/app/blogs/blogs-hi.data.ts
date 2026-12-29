@@ -40,18 +40,18 @@ export const BLOGS_HI: BlogPost[] = [
         <li><strong>नमी:</strong> बारिश के बीच तनाव कम।</li>
         <li><strong>पोषक:</strong> सूक्ष्मजीव बंधे पोषक खोलते हैं।</li>
       </ul>
-      <p>सत्वा में नीम–सरसों अर्क और <em>ट्राइकोडर्मा</em> भी हैं—<a href="/blogs/microbial-fertilizers-explained-satva-organics">बायोएक्टिव खाद</a> पर और पढ़ें।</p>
+      <p>सत्वा में नीम–सरसों अर्क और <em>ट्राइकोडर्मा</em> भी हैं—<a href="/blogs/microbial-fertilizers-explained-satva-organics/">बायोएक्टिव खाद</a> पर और पढ़ें।</p>
 
       <h2>राजिंदर की योजना</h2>
       <ol>
         <li><strong>वसंत (अप्रैल–मई):</strong> परिपक्व पेड़ पर 5–8 किग्रा ड्रिप लाइन के नीचे; 24 घंटे में सिंचाई।</li>
         <li><strong>फल सेट से पहले:</strong> कमजोर ब्लॉक पर हल्का टॉप-ड्रेस।</li>
-        <li><strong>मानसून तैयारी:</strong> <a href="/blogs/preparing-fields-monsoon-organic-manure">मानसून हैक्स</a> देखें।</li>
+        <li><strong>मानसून तैयारी:</strong> <a href="/blogs/preparing-fields-monsoon-organic-manure/">मानसून हैक्स</a> देखें।</li>
       </ol>
 
       <blockquote><em>"दादा जी गाय की खाद से खेती करते थे। सत्वा वर्मीकंपोस्ट ने वही जीवित मिट्टी लौटाई—हर साल दोहराने योग्य,"</em> राजिंदर कहते हैं।</blockquote>
 
-      <p class="blog-cta"><strong>बगान संभालना है?</strong> सत्वा वर्मीकंपोस्ट (1 किग्रा, 50 किग्रा, थोक) के लिए <a href="/contact">संपर्क करें</a>।</p>
+      <p class="blog-cta"><strong>बगान संभालना है?</strong> सत्वा वर्मीकंपोस्ट (1 किग्रा, 50 किग्रा, थोक) के लिए <a href="/contact/">संपर्क करें</a>।</p>
     `,
   },
   {
@@ -183,7 +183,7 @@ export const BLOGS_HI: BlogPost[] = [
       <p>नजदीकी KVK या NHM किट से pH और कार्बनिक पदार्थ जानें—फसल दिखने से पहले सुधार करें।</p>
 
       <h2>हैक 2: सब्जी खेत पर कवर फसल</h2>
-      <p>मूंग, मेथी या सरसों जैसी तेज फसलें 3–4 सप्ताह पहले बोएं। <a href="/blogs/vermicompost-vegetable-farming-dos-donts">सब्जी गाइड</a> देखें।</p>
+      <p>मूंग, मेथी या सरसों जैसी तेज फसलें 3–4 सप्ताह पहले बोएं। <a href="/blogs/vermicompost-vegetable-farming-dos-donts/">सब्जी गाइड</a> देखें।</p>
 
       <h2>हैक 3: बारिश से ठीक पहले वर्मीकंपोस्ट</h2>
       <p>सत्वा वर्मीकंपोस्ट 2–7 दिन पहले 8–10 सेमी गहराई तक मिलाएं। <em>ट्राइकोडर्मा</em> सक्रिय होता है; पोषक जुलाई–अगस्त में धीरे मिलते हैं।</p>
@@ -192,9 +192,9 @@ export const BLOGS_HI: BlogPost[] = [
       <p>गेंदा/नीम की कतारें लगाएं; उसी दिन कठोर रसायन न मिलाएं।</p>
 
       <h2>हैक 5: ढलान पर निकासी</h2>
-      <p>कंटूर खाइयां जलभराव और जड़ सड़न कम करती हैं। <a href="/blogs/hp-apple-farmer-success-satva-vermicompost">सेब केस स्टडी</a> देखें।</p>
+      <p>कंटूर खाइयां जलभराव और जड़ सड़न कम करती हैं। <a href="/blogs/hp-apple-farmer-success-satva-vermicompost/">सेब केस स्टडी</a> देखें।</p>
 
-      <p class="blog-cta"><strong>मानसून की तैयारी?</strong> <a href="/contact">सत्वा वर्मीकंपोस्ट</a> मंगवाएं।</p>
+      <p class="blog-cta"><strong>मानसून की तैयारी?</strong> <a href="/contact/">सत्वा वर्मीकंपोस्ट</a> मंगवाएं।</p>
     `,
   },
   {
@@ -264,8 +264,8 @@ export const BLOGS_HI: BlogPost[] = [
       <h2>महमूद का परीक्षण</h2>
       <p>एक हिस्से में वर्मीकंपोस्ट मिलाया, पड़ोसी पट्टी पुरानी योजना पर रही। फूल और कटाई में सुधार दिखा।</p>
       <blockquote><em>"मिट्टी फिर सांस लेने लगी,"</em> महमूद कहते हैं।</blockquote>
-      <p><a href="/blogs/microbial-fertilizers-explained-satva-organics">माइक्रोबियल खाद</a> पर विज्ञान पढ़ें।</p>
-      <p class="blog-cta"><a href="/contact">जम्मू-कश्मीर में थोक आपूर्ति</a> के लिए संपर्क करें।</p>
+      <p><a href="/blogs/microbial-fertilizers-explained-satva-organics/">माइक्रोबियल खाद</a> पर विज्ञान पढ़ें।</p>
+      <p class="blog-cta"><a href="/contact/">जम्मू-कश्मीर में थोक आपूर्ति</a> के लिए संपर्क करें।</p>
     `,
   },
   {
@@ -282,10 +282,10 @@ export const BLOGS_HI: BlogPost[] = [
       <p class="blog-lead">पश्चिमी और पूर्वी यूपी में गन्ना यूरिया–डीएपी पर चलता है—मार्जिन पतला। जब कीमतें बढ़ें, सवाल होता है: <em>टनेज बिना खर्च काटें?</em></p>
       <aside class="region-callout region-up"><span class="region-label">उत्तर प्रदेश</span><p>मेरठ, गोरखपुर, मुजफ्फरनगर</p></aside>
       <h2>वर्मीकंपोस्ट समीकरण बदलता है</h2>
-      <ul><li>धीमा नाइट्रोजन</li><li>बेहतर रतून</li><li>मिट्टी संरचना—<a href="/blogs/npk-vermicompost-vs-chemical-fertilizers">NPK गाइड</a></li></ul>
+      <ul><li>धीमा नाइट्रोजन</li><li>बेहतर रतून</li><li>मिट्टी संरचना—<a href="/blogs/npk-vermicompost-vs-chemical-fertilizers/">NPK गाइड</a></li></ul>
       <h2>दो रतून में बदलाव</h2>
       <ol><li>पहले सीजन: 20–30% आधारीय रासायनिक की जगह वर्मीकंपोस्ट</li><li>दूसरे सीजन: परीक्षण के बाद यूरिया घटाएं</li></ol>
-      <p class="blog-cta"><a href="/contact">50 किग्रा या थोक</a> के लिए कोटेशन लें।</p>
+      <p class="blog-cta"><a href="/contact/">50 किग्रा या थोक</a> के लिए कोटेशन लें।</p>
     `,
   },
   {
@@ -305,7 +305,7 @@ export const BLOGS_HI: BlogPost[] = [
       <h2>5 कदम</h2>
       <ol><li>बिस्तर बिछाएं</li><li>केंचुए छोड़ें</li><li>हफ्ते में छिलके/चाय पत्ती दें—मांस/तेल नहीं</li><li>60–90 दिन में खाद निकालें</li><li>गमले में 20–30% मिलाएं</li></ol>
       <p>मई की गर्मी में DIY धीमा हो तो <strong>सत्वा 1 किग्रा</strong> पैक लें।</p>
-      <p class="blog-cta"><a href="/contact">50 किग्रा ऑर्डर</a></p>
+      <p class="blog-cta"><a href="/contact/">50 किग्रा ऑर्डर</a></p>
     `,
   },
   {
@@ -320,17 +320,17 @@ export const BLOGS_HI: BlogPost[] = [
     imageUrl: '/assets/blogs/microbial_fertilizer_1778999588534.webp',
     content: `
       <p class="blog-lead">अनुभवी उत्पादक कहते हैं: <em>वर्मीकंपोस्ट एक काम नहीं—दस हैं।</em></p>
-      <h2>1. मानसून से पहले खेत</h2><p><a href="/blogs/preparing-fields-monsoon-organic-manure">5 हैक्स</a></p>
-      <h2>2. सेब बगान ड्रिप लाइन</h2><p><a href="/blogs/hp-apple-farmer-success-satva-vermicompost">केस स्टडी</a></p>
-      <h2>3. सब्जी बेड</h2><p><a href="/blogs/vermicompost-vegetable-farming-dos-donts">डोज़ गाइड</a></p>
+      <h2>1. मानसून से पहले खेत</h2><p><a href="/blogs/preparing-fields-monsoon-organic-manure/">5 हैक्स</a></p>
+      <h2>2. सेब बगान ड्रिप लाइन</h2><p><a href="/blogs/hp-apple-farmer-success-satva-vermicompost/">केस स्टडी</a></p>
+      <h2>3. सब्जी बेड</h2><p><a href="/blogs/vermicompost-vegetable-farming-dos-donts/">डोज़ गाइड</a></p>
       <h2>4. नर्सरी ट्रे 20–30%</h2>
-      <h2>5. केसर बेड (JK)</h2><p><a href="/blogs/kashmir-saffron-vermicompost-yield-guide">केसर गाइड</a></p>
+      <h2>5. केसर बेड (JK)</h2><p><a href="/blogs/kashmir-saffron-vermicompost-yield-guide/">केसर गाइड</a></p>
       <h2>6. गन्ना रोपण/रतून</h2>
       <h2>7. आलू ट्यूबर अवस्था</h2>
       <h2>8. कटाई के बाद मिट्टी</h2>
       <h2>9. छत के गमले</h2>
       <h2>10. नर्सरी पौध</h2>
-      <p class="blog-cta"><a href="/contact">फसल-विशिष्ट दर पूछें</a></p>
+      <p class="blog-cta"><a href="/contact/">फसल-विशिष्ट दर पूछें</a></p>
     `,
   },
   {
@@ -348,7 +348,7 @@ export const BLOGS_HI: BlogPost[] = [
       <h2>परीक्षण</h2><ul><li>प्लॉट A: पुरानी योजना</li><li>प्लॉट B: 2.5 टन/एकड़ + 30% कम आधार</li></ul>
       <h2>परिणाम</h2><p>ग्रेड A का हिस्सा B में बढ़ा; सीजन 2 में कम यूरिया पर समान पैदावार।</p>
       <blockquote><em>"रसायन से पत्ते हरे; वर्मीकंपोस्ट से मिट्टी जिसमें फिर बोना चाहूं,"</em> विक्रम।</blockquote>
-      <p class="blog-cta"><a href="/contact">विभाजित खेत के लिए ऑर्डर</a></p>
+      <p class="blog-cta"><a href="/contact/">विभाजित खेत के लिए ऑर्डर</a></p>
     `,
   },
   {
@@ -365,8 +365,8 @@ export const BLOGS_HI: BlogPost[] = [
       <p class="blog-lead">होली के बाद अक्सर गेहूं कटाई और थकी मिट्टी होती है—अगली बुआई से पहले जैविक पुनर्जीवन का मौका।</p>
       <h2>पुनर्जीवन कदम</h2>
       <ol><li>अवशेष साफ करें</li><li>वर्मीकंपोस्ट बिखेरकर 8–10 सेमी जुताई</li><li>एक सप्ताह में सिंचाई/हल्की बारिश</li></ol>
-      <p><a href="/blogs/preparing-fields-monsoon-organic-manure">मानसून तैयारी</a> से जोड़ें।</p>
-      <p class="blog-cta"><a href="/contact">ऑर्डर करें</a></p>
+      <p><a href="/blogs/preparing-fields-monsoon-organic-manure/">मानसून तैयारी</a> से जोड़ें।</p>
+      <p class="blog-cta"><a href="/contact/">ऑर्डर करें</a></p>
     `,
   },
   {
@@ -382,7 +382,7 @@ export const BLOGS_HI: BlogPost[] = [
     content: `
       <p class="blog-lead">शिमला की हिमालयन ग्रीन्स नर्सरी ने पॉटिंग मिक्स का 30% सत्वा वर्मीकंपोस्ट से बदला—जड़ और जीवितता में सुधार।</p>
       <h2>बदलाव</h2><ul><li>30% वर्मीकंपोस्ट मिश्रण</li><li>छात्र तुलना प्लॉट</li><li>डिस्पैच से पहले हल्का टॉप-ड्रेस</li></ul>
-      <p class="blog-cta"><a href="/contact">KVK/नर्सरी साझेदारी</a></p>
+      <p class="blog-cta"><a href="/contact/">KVK/नर्सरी साझेदारी</a></p>
     `,
   },
   {
@@ -397,8 +397,8 @@ export const BLOGS_HI: BlogPost[] = [
     imageUrl: '/assets/blogs/hp_apple_farmer_1778999525529.webp',
     content: `
       <p class="blog-lead">28 साल के अर्जुन वर्मा, मेरठ—"फार्मर टेकी"। मिट्टी नमी अलर्ट + सत्वा वर्मीकंपोस्ट + 200 सदस्यों का व्हाट्सऐप समूह।</p>
-      <h2>सबक</h2><ul><li>एक एकड़ से शुरू, लेखा रखें</li><li>फफूंदनाशक उसी दिन नहीं</li><li><a href="/blogs/vermicompost-uses-farmers-guide">10 उपयोग</a> पढ़ें</li></ul>
-      <p class="blog-cta"><a href="/contact">डेमो साझेदारी</a></p>
+      <h2>सबक</h2><ul><li>एक एकड़ से शुरू, लेखा रखें</li><li>फफूंदनाशक उसी दिन नहीं</li><li><a href="/blogs/vermicompost-uses-farmers-guide/">10 उपयोग</a> पढ़ें</li></ul>
+      <p class="blog-cta"><a href="/contact/">डेमो साझेदारी</a></p>
     `,
   },
 ];

@@ -24,7 +24,7 @@ export class Contact {
   private readonly sheetLead = inject(SheetLeadService);
   private readonly whatsApp = inject(WhatsAppService);
 
-  readonly locale = inject(LocaleService);
+  private readonly locale = inject(LocaleService);
   protected readonly whatsappUrl = WHATSAPP_BASE_URL;
 
   protected readonly submitAttempted = signal(false);
