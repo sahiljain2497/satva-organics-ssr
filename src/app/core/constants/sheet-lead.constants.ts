@@ -9,4 +9,5 @@
  *
  * Leave empty to keep WhatsApp-only flow without failing form submissions.
  */
-export const SHEET_WEBHOOK_URL = '';
+export const SHEET_WEBHOOK_URL =
+  'https://script.google.com/macros/s/AKfycbx5XrBqHVP9bybIihP0hZdR7Ga6QkvzXsg5mgRshtGs_B_mzc5E7TwTNFgD3eFd6iYHtg/exec';
