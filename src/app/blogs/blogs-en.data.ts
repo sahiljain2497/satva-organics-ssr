@@ -4,10 +4,10 @@ const UPDATED = '2026-12-29';
 
 export const BLOGS_EN: BlogPost[] = [
   {
-    title: 'Apple Orchard Field Guide: Timing & Dosage',
+    title: 'Apple Tonic vs Vermicompost: HP Orchard Nutrition',
     slug: 'hp-apple-farmer-success-satva-vermicompost',
     metaDescription:
-      'Field guide for Himachal apple growers: vermicompost timing, starting doses, and soil recovery steps for bloom, colour, and orchard nutrition.',
+      'Compare orchard vermicompost with liquid apple tonics for Himachal soil nutrition. Timing, dosage starting points, and how growers use both.',
     author: 'Satva Organics',
     date: '2026-05-17',
     updatedDate: UPDATED,
@@ -32,6 +32,11 @@ export const BLOGS_EN: BlogPost[] = [
         answer:
           'Best window is April–May (pre-monsoon) and again lightly before fruit set. Pair with irrigation within 24 hours of incorporation.',
       },
+      {
+        question: 'Is vermicompost the same as a liquid apple tonic?',
+        answer:
+          'No. Liquid apple tonics and foliar sprays are typically short-cycle leaf feeds. Vermicompost conditions the root-zone soil with organic matter and microbes. Some orchards use both; one does not replace the other.',
+      },
     ],
     content: `
       <p class="blog-lead"><em>Field guide / example scenario.</em> Names and outcomes below illustrate a typical orchard transition pattern—not a guaranteed result for every block. In 2019, Rajinder Singh’s two-acre Royal Delicious block near Shimla looked tired—small fruit, pale colour, and soil that had stopped responding to DAP. By 2025, after a biology-first plan with Satva Organics vermicompost and proper timing, his block showed stronger bloom and better fruit colour in local mandi grading.</p>
@@ -54,6 +59,9 @@ export const BLOGS_EN: BlogPost[] = [
         <li><strong>Nutrient access:</strong> Microbes unlock phosphorus and micronutrients already present in the soil.</li>
       </ul>
       <p>Satva Organics vermicompost goes further with neem and mustard botanical extracts plus <em>Trichoderma</em>—supporting root-zone defence in wet HP soils. Read more on <a href="/blogs/microbial-fertilizers-explained-satva-organics/">why bioactive manure beats plain compost</a>.</p>
+
+      <h2>Vermicompost vs Liquid Apple Tonics</h2>
+      <p>Many Himachal growers compare orchard vermicompost with liquid “apple tonics” and foliar stimulants. They are not the same job. Tonics and foliar sprays are typically short-cycle leaf feeds. Vermicompost is a soil conditioner—organic matter, microbes, and slower nutrition in the root zone. Some orchards use both; vermicompost does not replace a foliar programme, and a tonic does not rebuild tired soil. Choose based on a soil test and local advice, not a single product claim.</p>
 
       <h2>Rajinder’s Application Plan</h2>
       <p>He treated vermicompost as a seasonal programme—not a one-time bag dump:</p>

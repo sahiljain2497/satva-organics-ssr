@@ -1,3 +1,38 @@
-# Cloudflare Pages path redirects (relative paths only).
+# Cloudflare path redirects (relative paths only).
 # Configure www.satvaorganic.org -> https://satvaorganic.org in Cloudflare Redirect Rules.
+#
+# Workers static assets default to 307 for trailing-slash normalization.
+# These 301s are a Pages-compatible backup; the Worker in worker/index.ts
+# is the primary 301 for Workers deploys (run_worker_first).
+# Do not add a catch-all /:page rule — it would slash-redirect .xml/.txt files.
 /hi /hi/ 301
+/contact /contact/ 301
+/blogs /blogs/ 301
+/bulk-vermicompost /bulk-vermicompost/ 301
+/apple-orchards /apple-orchards/ 301
+/polyhouse-farmers /polyhouse-farmers/ 301
+/nurseries /nurseries/ 301
+/dealer-program /dealer-program/ 301
+/quality-lab-reports /quality-lab-reports/ 301
+/packaging-sizes /packaging-sizes/ 301
+/himachal-pradesh /himachal-pradesh/ 301
+/jammu-kashmir /jammu-kashmir/ 301
+/uttar-pradesh /uttar-pradesh/ 301
+/punjab-haryana /punjab-haryana/ 301
+/pan-india-supply /pan-india-supply/ 301
+/blogs/:slug /blogs/:slug/ 301
+/hi/contact /hi/contact/ 301
+/hi/blogs /hi/blogs/ 301
+/hi/bulk-vermicompost /hi/bulk-vermicompost/ 301
+/hi/apple-orchards /hi/apple-orchards/ 301
+/hi/polyhouse-farmers /hi/polyhouse-farmers/ 301
+/hi/nurseries /hi/nurseries/ 301
+/hi/dealer-program /hi/dealer-program/ 301
+/hi/quality-lab-reports /hi/quality-lab-reports/ 301
+/hi/packaging-sizes /hi/packaging-sizes/ 301
+/hi/himachal-pradesh /hi/himachal-pradesh/ 301
+/hi/jammu-kashmir /hi/jammu-kashmir/ 301
+/hi/uttar-pradesh /hi/uttar-pradesh/ 301
+/hi/punjab-haryana /hi/punjab-haryana/ 301
+/hi/pan-india-supply /hi/pan-india-supply/ 301
+/hi/blogs/:slug /hi/blogs/:slug/ 301
