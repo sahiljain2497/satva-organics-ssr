@@ -39,18 +39,18 @@ export class BlogDetail implements OnInit {
       if (slug) {
         this.blog = this.blogsService.getBySlug(slug);
         if (this.blog) {
-          const canonicalUrl = `${SITE_URL}/blogs/${this.blog.slug}`;
+          const isHi = this.locale.isHindi;
           const imageUrl = this.blog.imageUrl.startsWith('http')
             ? this.blog.imageUrl
             : `${SITE_URL}${this.blog.imageUrl}`;
 
           this.seo.setPageSeo({
-            title: `${this.blog.title} | Satva Organics Blog`,
+            title: isHi
+              ? `${this.blog.title} | सत्वा ऑर्गेनिक्स ब्लॉग`
+              : `${this.blog.title} | Satva Organics Blog`,
             description: this.blog.metaDescription,
-            canonicalUrl,
             imageUrl,
           });
-          const isHi = this.locale.isHindi;
           const jsonLd: object[] = [
             blogPostingSchema(this.blog, isHi),
             breadcrumbSchema(

@@ -60,11 +60,11 @@
       { "path": "/uttar-pradesh", "label": "Uttar Pradesh" },
       { "path": "/punjab-haryana", "label": "Punjab & Haryana" },
       { "path": "/bulk-vermicompost", "label": "Bulk Supply" },
-      { "path": "/blogs/vermicompost-vegetable-farming-dos-donts", "label": "Vegetable Farming Guide" }
+      { "path": "/blogs/vermicompost-vegetable-farming-dos-donts/", "label": "Vegetable Farming Guide" }
     ],
     "cta": { "title": "Polyhouse Crop Guide", "description": "Tell us your crop and district for pack and application tips." },
     "seo": {
-      "title": "Vermicompost for Polyhouse Vegetables - Tomato, Capsicum & Cucumber | Satva",
+      "title": "Polyhouse Vermicompost | Tomato, Capsicum, Cucumber",
       "description": "Premium vermicompost for polyhouse vegetable growers. Usage guidance for tomato, capsicum, cucumber, nursery trays, and protected cultivation beds."
     },
     "schemaDescription": "Vermicompost for polyhouse and protected vegetable cultivation.",
@@ -76,7 +76,7 @@
     "whatsappCta": "पॉलीहाउस फसल गाइड",
     "badge": "पॉलीहाउस किसान",
     "heroTitle": "पॉलीहाउस सब्जियों के लिए वर्मीकम्पोस्ट",
-    "heroLead": "संरक्षित खेती में बेड और मीडिया में स्थिर जैविक पदार्थ चाहिए। टमाटर, शिमला मिर्च, खीरा और फूलों के लिए सत्व वर्मीकम्पोस्ट।",
+    "heroLead": "संरक्षित खेती में बेड और मीडिया में स्थिर जैविक पदार्थ चाहिए। टमाटर, शिमला मिर्च, खीरा और फूलों के लिए सत्वा वर्मीकम्पोस्ट।",
     "sectionsBeforeTable": [
       {
         "title": "पॉलीहाउस मिट्टी को वर्मीकम्पोस्ट क्यों चाहिए",
@@ -116,11 +116,11 @@
       { "path": "/uttar-pradesh", "label": "उत्तर प्रदेश" },
       { "path": "/punjab-haryana", "label": "पंजाब और हरियाणा" },
       { "path": "/bulk-vermicompost", "label": "थोक" },
-      { "path": "/blogs/vermicompost-vegetable-farming-dos-donts", "label": "सब्जी गाइड" }
+      { "path": "/blogs/vermicompost-vegetable-farming-dos-donts/", "label": "सब्जी गाइड" }
     ],
     "cta": { "title": "पॉलीहाउस गाइड", "description": "फसल और जिला बताएँ।" },
     "seo": {
-      "title": "पॉलीहाउस सब्जियों के लिए वर्मीकम्पोस्ट | सत्व",
+      "title": "पॉलीहाउस सब्जियों के लिए वर्मीकम्पोस्ट | सत्वा",
       "description": "टमाटर, शिमला मिर्च, खीरा और संरक्षित खेती के लिए प्रीमियम वर्मीकम्पोस्ट।"
     },
     "schemaDescription": "पॉलीहाउस और संरक्षित सब्जी खेती के लिए वर्मीकम्पोस्ट।",

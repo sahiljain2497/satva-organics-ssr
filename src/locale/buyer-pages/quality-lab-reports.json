@@ -62,7 +62,7 @@
     "links": [
       { "path": "/packaging-sizes", "label": "Packaging Sizes" },
       { "path": "/bulk-vermicompost", "label": "Bulk Supply" },
-      { "path": "/dealer-program", "label": "Dealer Program" },
+      { "path": "/blogs/npk-vermicompost-vs-chemical-fertilizers/", "label": "NPK vs Vermicompost Guide" },
       { "path": "/contact", "label": "Contact" }
     ],
     "cta": { "title": "Request Batch Details", "description": "WhatsApp your order size and district for current lot information." },
@@ -78,7 +78,7 @@
     "productCta": "बैच विवरण माँगें",
     "whatsappCta": "नवीनतम बैच विवरण",
     "badge": "गुणवत्ता",
-    "heroTitle": "वर्मीकम्पोस्ट गुणवत्ता जाँच और लैब रिपोर्ट | सत्व",
+    "heroTitle": "वर्मीकम्पोस्ट गुणवत्ता जाँच और लैब रिपोर्ट | सत्वा",
     "heroLead": "हर लॉट पर नमी, पकापन, छनाई, रोगजनक नियंत्रण और सूक्ष्मजीव समृद्धि की जाँच। थोक ऑर्डर से पहले दस्तावेज़ अनुरोध करें।",
     "sectionsBeforeTable": [
       {
@@ -121,15 +121,15 @@
     "links": [
       { "path": "/packaging-sizes", "label": "पैकेजिंग" },
       { "path": "/bulk-vermicompost", "label": "थोक" },
-      { "path": "/dealer-program", "label": "डीलर" },
+      { "path": "/blogs/npk-vermicompost-vs-chemical-fertilizers/", "label": "NPK बनाम वर्मीकंपोस्ट गाइड" },
       { "path": "/contact", "label": "संपर्क" }
     ],
     "cta": { "title": "बैच विवरण", "description": "ऑर्डर आकार और जिला व्हाट्सप्प करें।" },
     "seo": {
-      "title": "वर्मीकम्पोस्ट गुणवत्ता जाँच | सत्व ऑर्गेनिक्स",
-      "description": "बैच नियंत्रण, नमी, पकापन और लैब दस्तावेज़ के साथ सत्व गुणवत्ता।"
+      "title": "वर्मीकम्पोस्ट गुणवत्ता जाँच | सत्वा ऑर्गेनिक्स",
+      "description": "सत्वा ऑर्गेनिक्स वर्मीकम्पोस्ट की बैच जांच, नमी, पकापन और लैब दस्तावेज़। थोक खरीद से पहले वर्तमान लॉट की गुणवत्ता रिपोर्ट माँगें।"
     },
-    "schemaDescription": "सत्व वर्मीकम्पोस्ट गुणवत्ता नियंत्रण।",
+    "schemaDescription": "सत्वा वर्मीकम्पोस्ट गुणवत्ता नियंत्रण।",
     "areaServed": ["India"],
     "breadcrumbName": "गुणवत्ता रिपोर्ट"
   }

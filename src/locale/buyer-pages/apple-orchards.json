@@ -64,11 +64,11 @@
       { "path": "/himachal-pradesh", "label": "Himachal Pradesh" },
       { "path": "/jammu-kashmir", "label": "Jammu & Kashmir" },
       { "path": "/bulk-vermicompost", "label": "Bulk Supply" },
-      { "path": "/blogs/hp-apple-farmer-success-satva-vermicompost", "label": "Apple Orchard Field Guide" }
+      { "path": "/blogs/hp-apple-farmer-success-satva-vermicompost/", "label": "Apple Orchard Field Guide" }
     ],
     "cta": { "title": "Get Orchard Dosage Guidance", "description": "Share your district and approximate tree count for pack and freight guidance." },
     "seo": {
-      "title": "Vermicompost for Apple Orchards - Usage, Timing & Bulk Supply | Satva",
+      "title": "Vermicompost for Apple Orchards | Timing & Supply",
       "description": "Learn how Satva vermicompost supports apple orchard soil health, root growth, moisture retention, and nutrient availability. Get crop-wise dosage guidance and bulk supply."
     },
     "schemaDescription": "Vermicompost for apple orchards with dosage guidance and bulk supply across North India.",
@@ -86,7 +86,7 @@
         "title": "सेब बागानों को जैविक मिट्टी देखभाल क्यों चाहिए",
         "paragraphs": [
           "कई बागान थकी, अम्लीय मिट्टी और रासायनिक कार्यक्रमों से प्रभावित हैं। वर्मीकम्पोस्ट स्थिर जैविक पदार्थ और लाभकारी जीव जोड़ता है।",
-          "सत्व का फ़ॉर्मूला Trichoderma, Azotobacter, PSB और वनस्पति अर्क से समृद्ध है। खुराक मिट्टी परीक्षण और स्थानीय सलाह पर निर्भर करती है।"
+          "सत्वा का फ़ॉर्मूला Trichoderma, Azotobacter, PSB और वनस्पति अर्क से समृद्ध है। खुराक मिट्टी परीक्षण और स्थानीय सलाह पर निर्भर करती है।"
         ]
       }
     ],
@@ -121,12 +121,12 @@
       { "path": "/himachal-pradesh", "label": "हिमाचल प्रदेश" },
       { "path": "/jammu-kashmir", "label": "जम्मू-कश्मीर" },
       { "path": "/bulk-vermicompost", "label": "थोक सप्लाई" },
-      { "path": "/blogs/hp-apple-farmer-success-satva-vermicompost", "label": "बागान फील्ड गाइड" }
+      { "path": "/blogs/hp-apple-farmer-success-satva-vermicompost/", "label": "बागान फील्ड गाइड" }
     ],
     "cta": { "title": "बागान खुराक मार्गदर्शन", "description": "जिला और लगभग पेड़ संख्या साझा करें।" },
     "seo": {
-      "title": "सेब बागान के लिए वर्मीकम्पोस्ट | सत्व ऑर्गेनिक्स",
-      "description": "सेब बागान मिट्टी स्वास्थ्य, जड़ वृद्धि और थोक सप्लाई के लिए सत्व वर्मीकम्पोस्ट।"
+      "title": "सेब बागान के लिए वर्मीकम्पोस्ट | सत्वा ऑर्गेनिक्स",
+      "description": "सेब बागान मिट्टी स्वास्थ्य, जड़ वृद्धि और थोक सप्लाई के लिए सत्वा वर्मीकम्पोस्ट।"
     },
     "schemaDescription": "सेब बागानों के लिए वर्मीकम्पोस्ट खुराक और थोक सप्लाई।",
     "areaServed": ["India"],

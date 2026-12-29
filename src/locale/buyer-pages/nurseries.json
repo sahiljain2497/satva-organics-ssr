@@ -59,7 +59,7 @@
     "links": [
       { "path": "/bulk-vermicompost", "label": "Bulk Supply" },
       { "path": "/quality-lab-reports", "label": "Quality & Lab Reports" },
-      { "path": "/blogs/shimla-nursery-satva-vermicompost-case-study", "label": "Nursery Field Note" },
+      { "path": "/blogs/shimla-nursery-satva-vermicompost-case-study/", "label": "Nursery Field Note" },
       { "path": "/uttar-pradesh", "label": "Uttar Pradesh Supply" }
     ],
     "cta": { "title": "Nursery Supply Quote", "description": "Share your nursery location and monthly volume range." },
@@ -76,10 +76,10 @@
     "whatsappCta": "नर्सरी कोट माँगें",
     "badge": "नर्सरी",
     "heroTitle": "नर्सरी और पौधों के लिए वर्मीकम्पोस्ट",
-    "heroLead": "नर्सरी को पॉटिंग मिक्स और पौध रोपाई के लिए बार-बार एक जैसी गुणवत्ता चाहिए। 1 किलो ट्रायल से थोक तक सत्व सप्लाई।",
+    "heroLead": "नर्सरी को पॉटिंग मिक्स और पौध रोपाई के लिए बार-बार एक जैसी गुणवत्ता चाहिए। 1 किलो ट्रायल से थोक तक सत्वा सप्लाई।",
     "sectionsBeforeTable": [
       {
-        "title": "नर्सरी सत्व क्यों चुनती हैं",
+        "title": "नर्सरी सत्वा क्यों चुनती हैं",
         "paragraphs": [
           "पौध मीडिया में नरम जड़ों के लिए पका जैविक पदार्थ चाहिए। 10–20% मिलावट से बनावट और नमी बेहतर होती है।",
           "थोक कार्यक्रमों के लिए सुसंगत बैच और 50 किलो बैग।"
@@ -115,13 +115,13 @@
     "links": [
       { "path": "/bulk-vermicompost", "label": "थोक" },
       { "path": "/quality-lab-reports", "label": "गुणवत्ता" },
-      { "path": "/blogs/shimla-nursery-satva-vermicompost-case-study", "label": "फील्ड नोट" },
+      { "path": "/blogs/shimla-nursery-satva-vermicompost-case-study/", "label": "फील्ड नोट" },
       { "path": "/uttar-pradesh", "label": "यूपी" }
     ],
     "cta": { "title": "नर्सरी कोट", "description": "स्थान और मासिक मात्रा बताएँ।" },
     "seo": {
-      "title": "नर्सरी के लिए वर्मीकम्पोस्ट | सत्व",
-      "description": "पॉटिंग मिक्स, जड़ विकास और रोपाई के लिए सत्व वर्मीकम्पोस्ट थोक सप्लाई।"
+      "title": "नर्सरी के लिए वर्मीकम्पोस्ट | सत्वा",
+      "description": "पॉटिंग मिक्स, जड़ विकास और रोपाई के लिए सत्वा वर्मीकम्पोस्ट थोक सप्लाई।"
     },
     "schemaDescription": "नर्सरी और पौध प्रसार के लिए वर्मीकम्पोस्ट।",
     "areaServed": ["India"],

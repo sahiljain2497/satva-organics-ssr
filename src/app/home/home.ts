@@ -39,8 +39,8 @@ export class Home {
     const isHi = this.locale.isHindi;
     this.seo.setPageSeo({
       title: isHi
-        ? 'सत्वा ऑर्गेनिक्स – सेब बागान, पॉलीहाउस और डीलरों के लिए शुद्ध वर्मीकम्पोस्ट'
-        : 'Satva Organics - Premium Vermicompost for Orchards, Polyhouses & Dealers',
+        ? 'सत्वा ऑर्गेनिक्स | बागान और खेती के लिए शुद्ध वर्मीकम्पोस्ट'
+        : 'Satva Organics | Vermicompost for Farms & Orchards',
       description: isHi
         ? 'सत्वा ऑर्गेनिक्स सेब बागानों, पॉलीहाउस सब्जियों, नर्सरी, थोक खरीदारों और कृषि डीलरों के लिए बायो-एक्टिव वर्मीकम्पोस्ट आपूर्ति करता है। फसल मार्गदर्शन या थोक कोटेशन के लिए संपर्क करें।'
         : 'Satva Organics supplies premium vermicompost for apple orchards, polyhouse vegetables, nurseries, bulk buyers, and agri-input dealers. Request crop-wise guidance or a bulk quote.',

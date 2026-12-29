@@ -197,6 +197,37 @@ function checkHtml(label, html, routePath) {
     errors.push(`${label}: /hi/ title is not localized to Hindi`);
   }
 
+  if (isHindi && routePath.startsWith('/hi/blogs/') && routePath !== '/hi/blogs/') {
+    const bodyMatch = html.match(/<div class="blog-content"[^>]*>([\s\S]*?)<\/div>/);
+    const body = bodyMatch?.[1] ?? '';
+    for (const m of body.matchAll(/href="([^"]+)"/g)) {
+      const href = m[1];
+      if (!isSitePageHref(href)) continue;
+      const pathOnly = (href.startsWith('http') ? new URL(href).pathname : href.split(/[?#]/)[0]) || '/';
+      if (pathOnly.startsWith('/') && !pathOnly.startsWith('/hi/') && pathOnly !== '/') {
+        errors.push(`${label}: unlocalized English link in Hindi blog body: ${href}`);
+      }
+    }
+    if (!html.includes('blog-sales-cta')) {
+      errors.push(`${label}: missing localized sales CTA`);
+    }
+    if (!html.includes('blog-faqs')) {
+      errors.push(`${label}: missing visible FAQs`);
+    }
+    if (/Need crop-wise guidance or bulk supply\?/.test(html)) {
+      errors.push(`${label}: English sales CTA prompt leaked into Hindi blog`);
+    }
+  }
+
+  if (!isHindi && routePath.startsWith('/blogs/') && routePath !== '/blogs/') {
+    if (!html.includes('blog-sales-cta')) {
+      errors.push(`${label}: missing sales CTA`);
+    }
+    if (!html.includes('blog-faqs')) {
+      errors.push(`${label}: missing visible FAQs`);
+    }
+  }
+
   return errors;
 }
 
@@ -213,17 +244,15 @@ function checkSitemap(xml) {
   }
 
   const locs = getSitemapEntries(xml);
+  const today = new Date().toISOString().slice(0, 10);
   for (const loc of locs) {
     if (!loc.endsWith('/')) {
       errors.push(`sitemap.xml: loc missing trailing slash: ${loc}`);
     }
-    const today = new Date().toISOString().slice(0, 10);
-    if (
-      loc.includes('bulk-vermicompost') &&
-      new RegExp(`<loc>${loc.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</loc>[\\s\\S]*?<lastmod>${today}</lastmod>`).test(
-        xml,
-      )
-    ) {
+    if (!loc.includes('bulk-vermicompost')) continue;
+    const escaped = loc.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const block = xml.match(new RegExp(`<url>\\s*<loc>${escaped}</loc>(?:(?!</url>)[\\s\\S])*</url>`))?.[0];
+    if (block?.includes(`<lastmod>${today}</lastmod>`)) {
       errors.push(`sitemap.xml: buyer lastmod reset to build date ${today}`);
     }
   }
