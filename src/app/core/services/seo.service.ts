@@ -2,7 +2,7 @@ import { DOCUMENT } from '@angular/common';
 import { Injectable, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 
-import { DEFAULT_OG_IMAGE } from '../constants/seo.constants';
+import { DEFAULT_OG_IMAGE, SITE_URL } from '../constants/seo.constants';
 import { LocaleService } from './locale.service';
 
 export interface PageSeo {
@@ -33,7 +33,8 @@ export class SeoService {
     this.meta.updateTag({ name: 'twitter:description', content: description });
     this.meta.updateTag({ name: 'twitter:image', content: imageUrl ?? DEFAULT_OG_IMAGE });
 
-    const origin = this.document.defaultView?.location.origin ?? 'https://satvaorganic.org';
+    this.meta.removeTag('name="robots"');
+    const origin = SITE_URL;
     const { en, hi } = this.locale.buildAlternateUrls(origin);
     const pageUrl = this.locale.isHindi ? hi : en;
 

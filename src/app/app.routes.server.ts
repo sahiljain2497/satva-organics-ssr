@@ -25,5 +25,5 @@ export const serverRoutes: ServerRoute[] = [
       return BLOGS_EN.map((b) => ({ slug: b.slug }));
     },
   },
-  { path: '**', renderMode: RenderMode.Server },
+  { path: '**', renderMode: RenderMode.Client },
 ];

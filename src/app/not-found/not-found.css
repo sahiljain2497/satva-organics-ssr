@@ -1,0 +1,28 @@
+.not-found-section {
+  padding: 5rem 0 6rem;
+  background: var(--bg-color);
+}
+
+.not-found-box {
+  max-width: 640px;
+  text-align: center;
+}
+
+.not-found-code {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.not-found-desc {
+  color: var(--text-light);
+  margin: 1rem auto 2rem;
+}
+
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}

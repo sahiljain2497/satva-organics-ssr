@@ -31,5 +31,8 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./pan-india-supply/pan-india-supply').then((m) => m.PanIndiaSupply),
   },
-  { path: '**', redirectTo: '', pathMatch: 'full' },
+  {
+    path: '**',
+    loadComponent: () => import('./not-found/not-found').then((m) => m.NotFound),
+  },
 ];

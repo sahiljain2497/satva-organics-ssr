@@ -1,0 +1,12 @@
+{
+  // Static-only Cloudflare Workers / Wrangler configuration.
+  // For Cloudflare Pages Git integration, set:
+  //   Build command: npm ci && npm run build:prod
+  //   Build output directory: dist/satva-angular/browser
+  "name": "satva-organics-ssr",
+  "compatibility_date": "2026-12-29",
+  "assets": {
+    "directory": "./dist/satva-angular/browser",
+    "not_found_handling": "404-page"
+  }
+}
