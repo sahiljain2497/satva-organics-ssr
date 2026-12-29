@@ -2,6 +2,8 @@ import { isPlatformBrowser } from '@angular/common';
 import { Injectable, LOCALE_ID, PLATFORM_ID, inject } from '@angular/core';
 import { Router } from '@angular/router';
 
+import { buildAlternateUrls, stripLocalePrefix, toLocalePath } from '../utils/locale-url';
+
 @Injectable({ providedIn: 'root' })
 export class LocaleService {
   private readonly localeId = inject(LOCALE_ID);
@@ -12,30 +14,15 @@ export class LocaleService {
     return this.localeId === 'hi';
   }
 
-  /** Prefix a path for the current locale (used in app.html nav/footer links). */
+  /** Prefix a path for the current locale (used in app.html nav/footer `[href]` links). */
   localPath(path: string): string {
-    const normalized = path.startsWith('/') ? path : `/${path}`;
-
-    if (this.isHindi) {
-      return normalized === '/' ? '/hi/' : `/hi${normalized}`;
-    }
-
-    return normalized;
+    return toLocalePath(path, this.isHindi);
   }
 
   /** Build hreflang alternate URLs for the current route. */
   buildAlternateUrls(origin: string): { en: string; hi: string } {
     const route = this.router.url.split('?')[0] ?? '/';
-    const base =
-      route === '/' || route === '/hi' || route === '/hi/'
-        ? '/'
-        : route.replace(/^\/hi/, '') || '/';
-    const suffix = base === '/' ? '/' : base;
-
-    return {
-      en: `${origin}${suffix}`,
-      hi: `${origin}/hi${suffix === '/' ? '/' : suffix}`,
-    };
+    return buildAlternateUrls(origin, route);
   }
 
   switchLocale(): void {
@@ -43,15 +30,8 @@ export class LocaleService {
       return;
     }
 
-    const route = this.router.url.split('?')[0] ?? '/';
-    const base = route.replace(/^\/hi(?=\/|$)/, '') || '/';
-    const target = this.isHindi
-      ? base === '/'
-        ? '/'
-        : base
-      : `/hi${base === '/' ? '/' : base}`;
-
-    window.location.href = target;
+    const route = stripLocalePrefix(this.router.url.split('?')[0] ?? '/');
+    window.location.href = toLocalePath(route, !this.isHindi);
   }
 
   getHtmlLang(): 'en' | 'hi' {

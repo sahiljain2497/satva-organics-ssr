@@ -1,4 +1,5 @@
 import { DEFAULT_OG_IMAGE, SITE_URL } from '../constants/seo.constants';
+import { toAbsoluteUrl } from '../utils/locale-url';
 
 export function localBusinessSchema(
   overrides: {
@@ -10,9 +11,11 @@ export function localBusinessSchema(
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     name: 'Satva Organics',
-    url: SITE_URL,
+    url: `${SITE_URL}/`,
     telephone: '+91-93400-00099',
     image: DEFAULT_OG_IMAGE,
+    logo: DEFAULT_OG_IMAGE,
+    openingHours: 'Mo-Sa 09:00-19:00',
     description:
       overrides.description ??
       'Premium vermicompost enriched with botanical extracts and beneficial microbes for sustainable farming across North India.',
@@ -34,6 +37,7 @@ export function localBusinessSchema(
 
 export function breadcrumbSchema(
   items: { name: string; path: string }[],
+  isHindi = false,
 ): object {
   return {
     '@context': 'https://schema.org',
@@ -42,7 +46,7 @@ export function breadcrumbSchema(
       '@type': 'ListItem',
       position: index + 1,
       name: item.name,
-      item: `${SITE_URL}${item.path}`,
+      item: toAbsoluteUrl(SITE_URL, item.path, isHindi),
     })),
   };
 }
@@ -64,15 +68,18 @@ export function faqPageSchema(
   };
 }
 
-export function blogPostingSchema(post: {
-  title: string;
-  metaDescription: string;
-  author: string;
-  date: string;
-  slug: string;
-  imageUrl: string;
-  updatedDate?: string;
-}): object {
+export function blogPostingSchema(
+  post: {
+    title: string;
+    metaDescription: string;
+    author: string;
+    date: string;
+    slug: string;
+    imageUrl: string;
+    updatedDate?: string;
+  },
+  isHindi = false,
+): object {
   const image = post.imageUrl.startsWith('http')
     ? post.imageUrl
     : `${SITE_URL}${post.imageUrl}`;
@@ -91,7 +98,7 @@ export function blogPostingSchema(post: {
     image,
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `${SITE_URL}/blogs/${post.slug}`,
+      '@id': toAbsoluteUrl(SITE_URL, `/blogs/${post.slug}`, isHindi),
     },
     publisher: {
       '@type': 'Organization',

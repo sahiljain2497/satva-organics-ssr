@@ -51,14 +51,14 @@ export const BLOGS_EN: BlogPost[] = [
         <li><strong>Moisture:</strong> Better water retention means less stress between showers on terraced blocks.</li>
         <li><strong>Nutrient access:</strong> Microbes unlock phosphorus and micronutrients already present in the soil.</li>
       </ul>
-      <p>Satva Organics vermicompost goes further with neem and mustard botanical extracts plus <em>Trichoderma</em>—supporting root-zone defence in wet HP soils. Read more on <a href="/blogs/microbial-fertilizers-explained-satva-organics">why bioactive manure beats plain compost</a>.</p>
+      <p>Satva Organics vermicompost goes further with neem and mustard botanical extracts plus <em>Trichoderma</em>—supporting root-zone defence in wet HP soils. Read more on <a href="/blogs/microbial-fertilizers-explained-satva-organics/">why bioactive manure beats plain compost</a>.</p>
 
       <h2>Rajinder’s Application Plan</h2>
       <p>He treated vermicompost as a seasonal programme—not a one-time bag dump:</p>
       <ol>
         <li><strong>Spring (April–May):</strong> 5–8 kg per mature tree under the canopy drip line; light incorporation; irrigate within 24 hours.</li>
         <li><strong>Pre fruit-set:</strong> A lighter top-dress where flowering was weak the previous year.</li>
-        <li><strong>Monsoon prep:</strong> Combined with cover advice from his KVK contact—see our <a href="/blogs/preparing-fields-monsoon-organic-manure">monsoon farming hacks</a> for timing tips.</li>
+        <li><strong>Monsoon prep:</strong> Combined with cover advice from his KVK contact—see our <a href="/blogs/preparing-fields-monsoon-organic-manure/">monsoon farming hacks</a> for timing tips.</li>
       </ol>
 
       <h2>Observed Changes Over Two Seasons</h2>
@@ -70,7 +70,7 @@ export const BLOGS_EN: BlogPost[] = [
         <li>Get a soil test (pH, organic carbon, P, K) before the season.</li>
         <li>Apply before flowering; never leave bags open in direct sun on terrace roads.</li>
         <li>Keep a 7–10 day gap if you must use fungicides—protect the microbes you just added.</li>
-        <li>Track bloom, fruit set, and mandi grade—not just bag NPK numbers. Our <a href="/blogs/npk-vermicompost-vs-chemical-fertilizers">NPK vs vermicompost guide</a> explains why.</li>
+        <li>Track bloom, fruit set, and mandi grade—not just bag NPK numbers. Our <a href="/blogs/npk-vermicompost-vs-chemical-fertilizers/">NPK vs vermicompost guide</a> explains why.</li>
       </ul>
 
       <h2>Frequently Asked Questions</h2>
@@ -81,7 +81,7 @@ export const BLOGS_EN: BlogPost[] = [
         <p>Incorporated compost binds to soil particles and releases nutrients slowly—it is far less prone to single-storm loss than soluble urea.</p>
       </div>
 
-      <p class="blog-cta"><strong>Ready to plan your orchard season?</strong> See our <a href="/apple-orchards">apple orchard guide</a>, <a href="/bulk-vermicompost">bulk supply page</a>, or <a href="/contact">contact us</a> for Shimla, Solan, and Kinnaur guidance.</p>
+      <p class="blog-cta"><strong>Ready to plan your orchard season?</strong> See our <a href="/apple-orchards/">apple orchard guide</a>, <a href="/bulk-vermicompost/">bulk supply page</a>, or <a href="/contact/">contact us</a> for Shimla, Solan, and Kinnaur guidance.</p>
     `,
   },
   {
@@ -221,7 +221,7 @@ export const BLOGS_EN: BlogPost[] = [
       <p>Visit your nearest Krishi Vigyan Kendra or use an NHM soil kit. Knowing pH and organic carbon lets you fix inputs before planting.</p>
 
       <h2>Hack 2: Cover Crops on Vegetable Plots</h2>
-      <p>Sow fast legumes three to four weeks before peak rain. Pair with our <a href="/blogs/vermicompost-vegetable-farming-dos-donts">vegetable vermicompost guide</a>.</p>
+      <p>Sow fast legumes three to four weeks before peak rain. Pair with our <a href="/blogs/vermicompost-vegetable-farming-dos-donts/">vegetable vermicompost guide</a>.</p>
 
       <h2>Hack 3: Time Vermicompost Just Before Rain</h2>
       <p>Apply Satva vermicompost two to seven days before the first strong spell. Incorporate 8–10 cm deep. Moisture activates <em>Trichoderma</em>; nutrients release steadily instead of flushing away like urea.</p>
@@ -230,9 +230,9 @@ export const BLOGS_EN: BlogPost[] = [
       <p>Interplant marigold or neem-border rows. Avoid same-day chemical mixes that kill microbes.</p>
 
       <h2>Hack 5: Drainage on Sloped Orchards</h2>
-      <p>Contour trenches prevent waterlogging and root rot on steep apple blocks. See our <a href="/apple-orchards">apple orchard guide</a> and <a href="/blogs/hp-apple-farmer-success-satva-vermicompost">field guide</a>.</p>
+      <p>Contour trenches prevent waterlogging and root rot on steep apple blocks. See our <a href="/apple-orchards/">apple orchard guide</a> and <a href="/blogs/hp-apple-farmer-success-satva-vermicompost/">field guide</a>.</p>
 
-      <p class="blog-cta"><strong>Monsoon-ready?</strong> Stock Satva Vermicompost—<a href="/contact">request supply</a> for Himachal, J&amp;K, and UP.</p>
+      <p class="blog-cta"><strong>Monsoon-ready?</strong> Stock Satva Vermicompost—<a href="/contact/">request supply</a> for Himachal, J&amp;K, and UP.</p>
     `,
   },
   {
@@ -315,7 +315,7 @@ export const BLOGS_EN: BlogPost[] = [
       <blockquote><em>"It felt like the soil could breathe again. The corms looked healthier at lifting time,"</em> Mehmood says.</blockquote>
 
       <h2>Why Satva Works for High-Value JK Crops</h2>
-      <p>Satva’s blend combines earthworm-processed manure with neem and turmeric botanical extracts plus <em>Trichoderma</em>—supporting root-zone defence in cool, damp soils. For saffron, that means better moisture retention and microbial life without the salt shock of raw chemicals. Read our <a href="/blogs/microbial-fertilizers-explained-satva-organics">microbial fertilizer explainer</a> for the science.</p>
+      <p>Satva’s blend combines earthworm-processed manure with neem and turmeric botanical extracts plus <em>Trichoderma</em>—supporting root-zone defence in cool, damp soils. For saffron, that means better moisture retention and microbial life without the salt shock of raw chemicals. Read our <a href="/blogs/microbial-fertilizers-explained-satva-organics/">microbial fertilizer explainer</a> for the science.</p>
 
       <h2>Step-by-Step Application</h2>
       <ol>
@@ -325,7 +325,7 @@ export const BLOGS_EN: BlogPost[] = [
         <li>Avoid same-day fungicide drench; give microbes 7–10 days to establish.</li>
       </ol>
 
-      <p class="blog-cta"><strong>Growing saffron in JK?</strong> <a href="/contact">Contact Satva Organics</a> for bulk vermicompost and field guidance in Pulwama and Pampore.</p>
+      <p class="blog-cta"><strong>Growing saffron in JK?</strong> <a href="/contact/">Contact Satva Organics</a> for bulk vermicompost and field guidance in Pulwama and Pampore.</p>
     `,
   },
   {
@@ -360,7 +360,7 @@ export const BLOGS_EN: BlogPost[] = [
       <ul>
         <li><strong>Slow nitrogen:</strong> Organic release matches crop demand across the grand growth period.</li>
         <li><strong>Ratoon vigour:</strong> Better root-zone biology helps the next stool establish faster.</li>
-        <li><strong>Soil structure:</strong> Organic matter improves infiltration on flood-prone beds—see <a href="/blogs/npk-vermicompost-vs-chemical-fertilizers">NPK vs vermicompost</a>.</li>
+        <li><strong>Soil structure:</strong> Organic matter improves infiltration on flood-prone beds—see <a href="/blogs/npk-vermicompost-vs-chemical-fertilizers/">NPK vs vermicompost</a>.</li>
       </ul>
 
       <h2>A Practical Transition Plan</h2>
@@ -371,7 +371,7 @@ export const BLOGS_EN: BlogPost[] = [
         <li><strong>Track cost per tonne:</strong> Compare mandi/plant weight against total input spend—not just bag count.</li>
       </ol>
 
-      <p class="blog-cta"><strong>Sugarcane in UP?</strong> Order Satva Vermicompost in 50 kg bags or bulk—<a href="/contact">get a quote</a> for your district.</p>
+      <p class="blog-cta"><strong>Sugarcane in UP?</strong> Order Satva Vermicompost in 50 kg bags or bulk—<a href="/contact/">get a quote</a> for your district.</p>
     `,
   },
   {
@@ -413,7 +413,7 @@ export const BLOGS_EN: BlogPost[] = [
       <h2>When Ready-Made Satva Vermicompost Makes Sense</h2>
       <p>DIY is rewarding but slow for large beds or when worms die in peak May heat. Satva Organics premium vermicompost is fully processed, microbe-enriched, and consistent—ideal when you need reliable results for a full terrace season or want to skip bin odour complaints from neighbours.</p>
 
-      <p class="blog-cta"><strong>Short on time?</strong> Pick up Satva 1 kg packs for pots or <a href="/contact">order 50 kg</a> for community gardens in Lucknow.</p>
+      <p class="blog-cta"><strong>Short on time?</strong> Pick up Satva 1 kg packs for pots or <a href="/contact/">order 50 kg</a> for community gardens in Lucknow.</p>
     `,
   },
   {
@@ -430,36 +430,36 @@ export const BLOGS_EN: BlogPost[] = [
       <p class="blog-lead">Ask any experienced grower in Himachal, Kashmir, or the Gangetic plain and you will hear the same line: <em>vermicompost is not one trick—it is ten.</em> Here are the uses our customers repeat most often, with quick application notes for each.</p>
 
       <h2>1. Pre-Monsoon Field Incorporation</h2>
-      <p>Lock nutrients before July rains—see our <a href="/blogs/preparing-fields-monsoon-organic-manure">5 monsoon hacks</a>.</p>
+      <p>Lock nutrients before July rains—see our <a href="/blogs/preparing-fields-monsoon-organic-manure/">5 monsoon hacks</a>.</p>
 
       <h2>2. Apple Orchard Drip-Line Dressing</h2>
-      <p>5–8 kg per mature tree in spring; lighter before fruit set. <a href="/apple-orchards">Apple orchard guide</a>.</p>
+      <p>5–8 kg per mature tree in spring; lighter before fruit set. <a href="/apple-orchards/">Apple orchard guide</a>.</p>
 
       <h2>3. Vegetable Transplant Bed Mix</h2>
-      <p>2–3 tonnes/acre worked into beds—details in our <a href="/blogs/vermicompost-vegetable-farming-dos-donts">dos and don’ts guide</a>.</p>
+      <p>2–3 tonnes/acre worked into beds—details in our <a href="/blogs/vermicompost-vegetable-farming-dos-donts/">dos and don’ts guide</a>.</p>
 
       <h2>4. Nursery Tray Starter (20–30% blend)</h2>
       <p>Stronger seedlings without chemical burn—popular in JK polyhouses.</p>
 
       <h2>5. Saffron Bed Top-Dress (JK)</h2>
-      <p>Organic matter before corm planting—<a href="/blogs/kashmir-saffron-vermicompost-yield-guide">saffron guide</a>.</p>
+      <p>Organic matter before corm planting—<a href="/blogs/kashmir-saffron-vermicompost-yield-guide/">saffron guide</a>.</p>
 
       <h2>6. Sugarcane Planting & Ratoon</h2>
-      <p>Basal organic layer to cut long-term urea dependence—<a href="/blogs/up-sugarcane-fertilizer-cost-vermicompost">UP sugarcane tips</a>.</p>
+      <p>Basal organic layer to cut long-term urea dependence—<a href="/blogs/up-sugarcane-fertilizer-cost-vermicompost/">UP sugarcane tips</a>.</p>
 
       <h2>7. Potato Side-Dress at Tuber Initiation</h2>
-      <p>Improves tuber size distribution—compare in our <a href="/blogs/potato-farm-vermicompost-vs-chemical-fertilizer">field experiment post</a>.</p>
+      <p>Improves tuber size distribution—compare in our <a href="/blogs/potato-farm-vermicompost-vs-chemical-fertilizer/">field experiment post</a>.</p>
 
       <h2>8. Post-Harvest Soil Recovery</h2>
-      <p>Rebuild biology after wheat or vegetable pull—<a href="/blogs/post-holi-soil-revival-vermicompost">post-Holi soil revival</a>.</p>
+      <p>Rebuild biology after wheat or vegetable pull—<a href="/blogs/post-holi-soil-revival-vermicompost/">post-Holi soil revival</a>.</p>
 
       <h2>9. Terrace & Home Pots</h2>
-      <p>1 kg Satva pack per few large containers—<a href="/blogs/lucknow-home-garden-diy-vermicompost">Lucknow DIY guide</a>.</p>
+      <p>1 kg Satva pack per few large containers—<a href="/blogs/lucknow-home-garden-diy-vermicompost/">Lucknow DIY guide</a>.</p>
 
       <h2>10. Nursery Stock & Sapling Raising</h2>
-      <p>Shimla nurseries use vermicompost for uniform liners—see our <a href="/nurseries">nursery supply page</a> and <a href="/blogs/shimla-nursery-satva-vermicompost-case-study">nursery field note</a>.</p>
+      <p>Shimla nurseries use vermicompost for uniform liners—see our <a href="/nurseries/">nursery supply page</a> and <a href="/blogs/shimla-nursery-satva-vermicompost-case-study/">nursery field note</a>.</p>
 
-      <p class="blog-cta"><strong>Which use fits your farm?</strong> <a href="/contact">Message Satva Organics</a> for crop-specific rates and supply.</p>
+      <p class="blog-cta"><strong>Which use fits your farm?</strong> <a href="/contact/">Message Satva Organics</a> for crop-specific rates and supply.</p>
     `,
   },
   {
@@ -505,10 +505,10 @@ export const BLOGS_EN: BlogPost[] = [
       <ol>
         <li>Incorporate at planting—not surface dump after emergence.</li>
         <li>Soil test after Season 1 before cutting chemicals further.</li>
-        <li>Pair with our <a href="/blogs/npk-vermicompost-vs-chemical-fertilizers">NPK guide</a> to set expectations.</li>
+        <li>Pair with our <a href="/blogs/npk-vermicompost-vs-chemical-fertilizers/">NPK guide</a> to set expectations.</li>
       </ol>
 
-      <p class="blog-cta"><strong>Running your own trial?</strong> Order Satva Vermicompost for a split plot—<a href="/contact">we can suggest rates</a> for your district.</p>
+      <p class="blog-cta"><strong>Running your own trial?</strong> Order Satva Vermicompost for a split plot—<a href="/contact/">we can suggest rates</a> for your district.</p>
     `,
   },
   {
@@ -550,9 +550,9 @@ export const BLOGS_EN: BlogPost[] = [
         <li>Soil test after 3–4 weeks if planting high-value crops.</li>
       </ol>
 
-      <p>Link this with <a href="/blogs/preparing-fields-monsoon-organic-manure">monsoon prep</a> if kharif planting follows soon.</p>
+      <p>Link this with <a href="/blogs/preparing-fields-monsoon-organic-manure/">monsoon prep</a> if kharif planting follows soon.</p>
 
-      <p class="blog-cta"><strong>Revive your block this season.</strong> <a href="/contact">Order Satva Vermicompost</a> for HP, JK, and UP delivery.</p>
+      <p class="blog-cta"><strong>Revive your block this season.</strong> <a href="/contact/">Order Satva Vermicompost</a> for HP, JK, and UP delivery.</p>
     `,
   },
   {
@@ -588,9 +588,9 @@ export const BLOGS_EN: BlogPost[] = [
       </ul>
 
       <h2>Outcomes</h2>
-      <p>Survival after transplant improved in their tracking, and repeat orders from apple growers increased. The nursery markets “bio-ready” liners as a premium line—paired with advice to continue organic care in the field using our <a href="/apple-orchards">apple orchard guide</a>.</p>
+      <p>Survival after transplant improved in their tracking, and repeat orders from apple growers increased. The nursery markets “bio-ready” liners as a premium line—paired with advice to continue organic care in the field using our <a href="/apple-orchards/">apple orchard guide</a>.</p>
 
-      <p class="blog-cta"><strong>Nursery or KVK partnership?</strong> See <a href="/nurseries">nursery bulk supply</a> or <a href="/contact">contact Satva Organics</a> for HP delivery.</p>
+      <p class="blog-cta"><strong>Nursery or KVK partnership?</strong> See <a href="/nurseries/">nursery bulk supply</a> or <a href="/contact/">contact Satva Organics</a> for HP delivery.</p>
     `,
   },
   {
@@ -619,14 +619,14 @@ export const BLOGS_EN: BlogPost[] = [
       <ul>
         <li>Start with one acre and keep records—yield, grade, rupees spent.</li>
         <li>Never mix fresh vermicompost application with same-day fungicide.</li>
-        <li>Read <a href="/blogs/vermicompost-uses-farmers-guide">10 vermicompost uses</a> and pick one crop first.</li>
+        <li>Read <a href="/blogs/vermicompost-uses-farmers-guide/">10 vermicompost uses</a> and pick one crop first.</li>
         <li>Share results—viral adoption in villages is peer-to-peer, not ads.</li>
       </ul>
 
       <h2>Beyond UP: Stories in HP and JK</h2>
-      <p>Arjun’s group shares links to our <a href="/apple-orchards">Himachal apple guide</a>, <a href="/bulk-vermicompost">bulk supply page</a>, and <a href="/blogs/kashmir-saffron-vermicompost-yield-guide">Kashmir saffron guide</a>—examples of organic transition across crops and climates.</p>
+      <p>Arjun’s group shares links to our <a href="/apple-orchards/">Himachal apple guide</a>, <a href="/bulk-vermicompost/">bulk supply page</a>, and <a href="/blogs/kashmir-saffron-vermicompost-yield-guide/">Kashmir saffron guide</a>—examples of organic transition across crops and climates.</p>
 
-      <p class="blog-cta"><strong>Want to run a documented trial?</strong> <a href="/bulk-vermicompost">Request bulk quote</a> or <a href="/contact">contact Satva Organics</a> for North India supply.</p>
+      <p class="blog-cta"><strong>Want to run a documented trial?</strong> <a href="/bulk-vermicompost/">Request bulk quote</a> or <a href="/contact/">contact Satva Organics</a> for North India supply.</p>
     `,
   },
 ];

@@ -3,7 +3,6 @@ import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 
 import { WHATSAPP_BASE_URL } from '../../../core/constants/whatsapp.constants';
-import { LocaleService } from '../../../core/services/locale.service';
 import { SheetLeadService } from '../../../core/services/sheet-lead.service';
 import { WhatsAppService } from '../../../core/services/whatsapp.service';
 import { controlShowsError } from '../../utils/form-validation';
@@ -21,7 +20,6 @@ export class StateQuickContact {
   private readonly router = inject(Router);
   private readonly sheetLead = inject(SheetLeadService);
   private readonly whatsApp = inject(WhatsAppService);
-  readonly locale = inject(LocaleService);
 
   protected readonly whatsappUrl = WHATSAPP_BASE_URL;
 

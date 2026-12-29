@@ -47,10 +47,13 @@ export class StatePageComponent {
         description: this.content.schemaDescription,
         areaServed: this.content.areaServed,
       }),
-      breadcrumbSchema([
-        { name: this.locale.isHindi ? 'होम' : 'Home', path: '/' },
-        { name: this.content.breadcrumbName, path: this.config.path },
-      ]),
+      breadcrumbSchema(
+        [
+          { name: this.locale.isHindi ? 'होम' : 'Home', path: '/' },
+          { name: this.content.breadcrumbName, path: this.config.path },
+        ],
+        this.locale.isHindi,
+      ),
       faqPageSchema(this.content.faqs),
     ]);
   }

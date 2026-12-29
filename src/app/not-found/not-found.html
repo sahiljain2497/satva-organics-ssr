@@ -7,9 +7,9 @@
         आप जिस लिंक पर आए हैं वह हट चुका है या गलत है। नीचे दिए गए मुख्य पेजों से शुरुआत करें।
       </p>
       <div class="not-found-actions">
-        <a [routerLink]="locale.localPath('/')" class="btn btn-primary">होम पेज पर जाएं</a>
-        <a [routerLink]="locale.localPath('/blogs')" class="btn btn-outline">ब्लॉग पढ़ें</a>
-        <a [routerLink]="locale.localPath('/contact')" class="btn btn-outline">संपर्क करें</a>
+        <a routerLink="/" class="btn btn-primary">होम पेज पर जाएं</a>
+        <a routerLink="/blogs" class="btn btn-outline">ब्लॉग पढ़ें</a>
+        <a routerLink="/contact" class="btn btn-outline">संपर्क करें</a>
       </div>
     } @else {
       <h1>Page not found</h1>
@@ -17,9 +17,9 @@
         The page you requested does not exist or may have moved. Use the links below to continue.
       </p>
       <div class="not-found-actions">
-        <a [routerLink]="locale.localPath('/')" class="btn btn-primary">Go to Home</a>
-        <a [routerLink]="locale.localPath('/blogs')" class="btn btn-outline">Read Blog</a>
-        <a [routerLink]="locale.localPath('/contact')" class="btn btn-outline">Contact Us</a>
+        <a routerLink="/" class="btn btn-primary">Go to Home</a>
+        <a routerLink="/blogs" class="btn btn-outline">Read Blog</a>
+        <a routerLink="/contact" class="btn btn-outline">Contact Us</a>
       </div>
     }
   </div>

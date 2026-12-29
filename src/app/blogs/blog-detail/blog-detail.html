@@ -24,10 +24,21 @@
 
       <div class="blog-content-wrapper mt-6">
         <div class="blog-content" [innerHTML]="blog.content"></div>
+        @if (blog.faqs?.length) {
+          <section class="blog-faqs" aria-labelledby="blog-faqs-heading">
+            <h2 id="blog-faqs-heading" i18n="@@blogs.faqs">Frequently Asked Questions</h2>
+            @for (faq of blog.faqs; track faq.question) {
+              <div class="faq-item">
+                <h3 class="faq-question">{{ faq.question }}</h3>
+                <p class="faq-answer">{{ faq.answer }}</p>
+              </div>
+            }
+          </section>
+        }
         @if (blog.salesPagePath && blog.salesCtaLabel) {
           <div class="blog-sales-cta card">
             <p>Need crop-wise guidance or bulk supply?</p>
-            <a [routerLink]="locale.localPath(blog.salesPagePath)" class="btn btn-primary">{{
+            <a [routerLink]="blog.salesPagePath" class="btn btn-primary">{{
               blog.salesCtaLabel
             }}</a>
           </div>
