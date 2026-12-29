@@ -74,6 +74,19 @@ function ogUrl(html) {
   return m?.[1] || m?.[2] || null;
 }
 
+function metaNameContent(html, name) {
+  const re = new RegExp(
+    `<meta[^>]*name="${name}"[^>]*content="([^"]*)"|<meta[^>]*content="([^"]*)"[^>]*name="${name}"`,
+    'i',
+  );
+  const m = html.match(re);
+  return m?.[1] || m?.[2] || '';
+}
+
+function pageTitle(html) {
+  return html.match(/<title>([^<]*)<\/title>/i)?.[1]?.trim() ?? '';
+}
+
 function withoutBlogInnerHtml(html) {
   return html.replace(/<div class="blog-content"[^>]*>[\s\S]*?<\/div>/g, '');
 }
@@ -193,6 +206,21 @@ function checkHtml(label, html, routePath) {
     }
   }
 
+  const title = pageTitle(html);
+  const description = metaNameContent(html, 'description').trim();
+  if (!title) {
+    errors.push(`${label}: missing <title>`);
+  } else if (title.length > 80) {
+    errors.push(`${label}: title is ${title.length} chars (max 80): ${title}`);
+  }
+  if (!description) {
+    errors.push(`${label}: missing meta description`);
+  } else if (description.length < 70 || description.length > 185) {
+    errors.push(
+      `${label}: meta description is ${description.length} chars (want 70–185)`,
+    );
+  }
+
   if (routePath === '/hi/' && !/<title>[^<]*सत्वा[^<]*<\/title>/.test(html)) {
     errors.push(`${label}: /hi/ title is not localized to Hindi`);
   }
@@ -276,6 +304,24 @@ function verifyLocal() {
     if (!fs.existsSync(path.join(browserDir, required))) {
       errors.push(`Missing required file: ${required}`);
     }
+  }
+
+  const wranglerPath = path.join(projectRoot, 'wrangler.jsonc');
+  const wrangler = fs.existsSync(wranglerPath) ? fs.readFileSync(wranglerPath, 'utf8') : '';
+  if (!wrangler.includes('worker/index.ts') || !/"main"\s*:/.test(wrangler)) {
+    errors.push('wrangler.jsonc: missing Worker main (worker/index.ts) for 301 trailing-slash redirects');
+  }
+  if (!wrangler.includes('run_worker_first')) {
+    errors.push('wrangler.jsonc: missing run_worker_first so html_handling 307 would win');
+  }
+  if (!fs.existsSync(path.join(projectRoot, 'worker/index.ts'))) {
+    errors.push('Missing worker/index.ts');
+  }
+  const redirects = fs.existsSync(path.join(browserDir, '_redirects'))
+    ? fs.readFileSync(path.join(browserDir, '_redirects'), 'utf8')
+    : '';
+  if (!redirects.includes('/apple-orchards /apple-orchards/ 301')) {
+    errors.push('_redirects: missing 301 for /apple-orchards');
   }
 
   const sitemapPath = resolveSitemapPath();

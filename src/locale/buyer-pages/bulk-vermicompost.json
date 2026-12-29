@@ -4,7 +4,7 @@
     "whatsappCta": "Request Bulk Quote on WhatsApp",
     "badge": "Bulk Supply",
     "heroTitle": "Bulk Vermicompost Supplier — 50 kg Bags for Farmers & Dealers",
-    "heroLead": "Satva Organics supplies premium vermicompost in 50 kg farmer bags and bulk quantities for apple orchards, polyhouse farms, nurseries, agri-input dealers, FPOs, and institutional buyers across North India.",
+    "heroLead": "Satva Organics supplies bulk vermicompost in 50 kg bags for farmers, FPOs, dealers and wholesale buyers. Pricing depends on quantity, district freight and pack mix. Share your minimum-order enquiry, then we dispatch across Punjab, Himachal, J&K and Uttar Pradesh.",
     "sectionsBeforeTable": [
       {
         "title": "Who Bulk Vermicompost Is For",
@@ -52,12 +52,20 @@
     "faqTitle": "Bulk Vermicompost — FAQs",
     "faqs": [
       {
-        "question": "What is the minimum order for 50 kg bags?",
-        "answer": "We discuss minimum quantity based on your district and freight. Many farm and dealer orders start from a few bags; bulk tonne orders have separate MOQ. WhatsApp us with your location for a quick quote."
+        "question": "What is the minimum order for 50 kg bags or a 500-bag lot?",
+        "answer": "MOQ depends on your district and freight. Farm and dealer orders often start from a few 50 kg bags; 500-bag and tonne lots have a separate wholesale MOQ. WhatsApp your location and quantity for a firm quote."
       },
       {
-        "question": "Do you supply outside Himachal, J&K, and UP?",
-        "answer": "Yes. Our core markets are North India, and we also serve pan-India wholesale buyers through coordinated freight."
+        "question": "How is bulk / wholesale pricing decided?",
+        "answer": "Price depends on bag count, whether you need 50 kg farm bags or loose bulk, destination freight, and whether the order is a one-off or a repeat FPO/dealer programme. We do not publish a single rate—enquire with district and quantity."
+      },
+      {
+        "question": "Do you dispatch bulk vermicompost across Punjab, Himachal, J&K and UP?",
+        "answer": "Yes. Core dispatch is Punjab, Himachal Pradesh, Jammu & Kashmir and Uttar Pradesh, with pan-India wholesale freight coordinated on enquiry."
+      },
+      {
+        "question": "Can FPOs, dealers and wholesale buyers order from you?",
+        "answer": "Yes. We supply 50 kg bags and bulk tonnes to FPOs, cooperatives, agri dealers and institutional buyers. Share your monthly offtake for pack and freight guidance."
       },
       {
         "question": "How do I know the compost is mature enough?",
@@ -73,8 +81,8 @@
     ],
     "cta": { "title": "Request a Bulk Quote", "description": "Tell us your district, quantity range, and crop—we usually reply within 2 hours." },
     "seo": {
-      "title": "Bulk Vermicompost | 50 kg Bags for Farmers",
-      "description": "Buy bulk vermicompost and 50 kg farmer bags from Satva Organics. Suitable for orchards, nurseries, polyhouse growers, agri dealers, and large farms."
+      "title": "Bulk Vermicompost — 50 kg Bags, Wholesale & FPO",
+      "description": "Buy bulk vermicompost in 50 kg bags. Wholesale for FPOs, dealers and farms. Ask MOQ, pricing and dispatch across Punjab, Himachal, J&K and UP."
     },
     "schemaDescription": "Bulk vermicompost and 50 kg bag supplier for farms, nurseries, and agri dealers in India.",
     "areaServed": ["India"],
@@ -85,7 +93,7 @@
     "whatsappCta": "थोक कोट के लिए व्हाट्सप्प करें",
     "badge": "थोक सप्लाई",
     "heroTitle": "थोक वर्मीकम्पोस्ट सप्लायर — किसानों और डीलरों के लिए 50 किलो बैग",
-    "heroLead": "सत्वा ऑर्गेनिक्स सेब बागान, पॉलीहाउस, नर्सरी, एग्री डीलर, FPO और संस्थागत खरीदारों के लिए 50 किलो बैग और थोक मात्रा में प्रीमियम वर्मीकम्पोस्ट सप्लाई करता है।",
+    "heroLead": "सत्वा ऑर्गेनिक्स किसानों, FPO, डीलरों और होलसेल खरीदारों के लिए 50 किलो बैग में थोक वर्मीकम्पोस्ट सप्लाई करता है। कीमत मात्रा, जिले का फ्रेट और पैक पर निर्भर करती है। न्यूनतम ऑर्डर पूछें—पंजाब, हिमाचल, जम्मू-कश्मीर और उत्तर प्रदेश में डिस्पैच।",
     "sectionsBeforeTable": [
       {
         "title": "थोक वर्मीकम्पोस्ट किसके लिए",
@@ -133,12 +141,20 @@
     "faqTitle": "थोक वर्मीकम्पोस्ट — अक्सर पूछे जाने वाले प्रश्न",
     "faqs": [
       {
-        "question": "50 किलो बैग का न्यूनतम ऑर्डर?",
-        "answer": "जिले और फ्रेट के अनुसार MOQ तय होता है। स्थान बताकर व्हाट्सप्प पर कोट लें।"
+        "question": "50 किलो बैग या 500 बैग लॉट का न्यूनतम ऑर्डर?",
+        "answer": "MOQ जिले और फ्रेट पर निर्भर करता है। खेत/डीलर ऑर्डर कुछ 50 किलो बैग से शुरू हो सकते हैं; 500 बैग और टन लॉट का अलग होलसेल MOQ है। स्थान और मात्रा बताकर व्हाट्सप्प पर पक्का कोट लें।"
       },
       {
-        "question": "क्या HP, J&K, UP के बाहर भी सप्लाई?",
-        "answer": "हाँ। उत्तर भारत के साथ पैन-इंडिया थोक खरीदारों की भी सेवा।"
+        "question": "थोक / होलसेल कीमत कैसे तय होती है?",
+        "answer": "कीमत बैग संख्या, 50 किलो फार्म बैग या ढीला थोक, गंतव्य फ्रेट, और एक बार का ऑर्डर या नियमित FPO/डीलर कार्यक्रम पर निर्भर करती है। एक दर प्रकाशित नहीं करते—जिला और मात्रा के साथ पूछताछ करें।"
+      },
+      {
+        "question": "क्या पंजाब, हिमाचल, जम्मू-कश्मीर और यूपी में थोक डिस्पैच?",
+        "answer": "हाँ। मुख्य डिस्पैच पंजाब, हिमाचल प्रदेश, जम्मू-कश्मीर और उत्तर प्रदेश है। पैन-इंडिया होलसेल फ्रेट पूछताछ पर।"
+      },
+      {
+        "question": "क्या FPO, डीलर और होलसेल खरीदार ऑर्डर कर सकते हैं?",
+        "answer": "हाँ। हम FPO, सहकारी, एग्री डीलर और संस्थागत खरीदारों को 50 किलो बैग और थोक टन सप्लाई करते हैं। मासिक खपत बताएँ।"
       },
       {
         "question": "पकापन कैसे जाँचें?",
@@ -154,8 +170,8 @@
     ],
     "cta": { "title": "थोक कोट माँगें", "description": "जिला, मात्रा और फसल बताएँ—आमतौर पर 2 घंटे में जवाब।" },
     "seo": {
-      "title": "थोक वर्मीकम्पोस्ट सप्लायर - 50 किलो बैग | सत्वा ऑर्गेनिक्स",
-      "description": "सत्वा से थोक वर्मीकम्पोस्ट और 50 किलो बैग खरीदें। बागान, नर्सरी, पॉलीहाउस और एग्री डीलर के लिए उपयुक्त।"
+      "title": "थोक वर्मीकम्पोस्ट — 50 किलो बैग, FPO व डीलर | सत्वा",
+      "description": "50 किलो बैग में थोक वर्मीकम्पोस्ट खरीदें। FPO, डीलर और खेतों के लिए होलसेल। MOQ, कीमत और पंजाब, हिमाचल, जम्मू-कश्मीर, यूपी डिस्पैच पूछें।"
     },
     "schemaDescription": "भारत में खेत, नर्सरी और एग्री डीलर के लिए थोक वर्मीकम्पोस्ट सप्लायर।",
     "areaServed": ["India"],

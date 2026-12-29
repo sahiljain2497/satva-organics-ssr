@@ -39,11 +39,11 @@ export class Home {
     const isHi = this.locale.isHindi;
     this.seo.setPageSeo({
       title: isHi
-        ? 'सत्वा ऑर्गेनिक्स | बागान और खेती के लिए शुद्ध वर्मीकम्पोस्ट'
-        : 'Satva Organics | Vermicompost for Farms & Orchards',
+        ? 'मोहाली में शुद्ध वर्मीकम्पोस्ट सप्लायर | सत्वा ऑर्गेनिक्स'
+        : 'Pure Vermicompost Supplier in Mohali, Punjab | Satva',
       description: isHi
-        ? 'सत्वा ऑर्गेनिक्स सेब बागानों, पॉलीहाउस सब्जियों, नर्सरी, थोक खरीदारों और कृषि डीलरों के लिए बायो-एक्टिव वर्मीकम्पोस्ट आपूर्ति करता है। फसल मार्गदर्शन या थोक कोटेशन के लिए संपर्क करें।'
-        : 'Satva Organics supplies premium vermicompost for apple orchards, polyhouse vegetables, nurseries, bulk buyers, and agri-input dealers. Request crop-wise guidance or a bulk quote.',
+        ? 'पंजाब के मोहाली से शुद्ध वर्मीकम्पोस्ट—50 किलो थोक बैग, उत्तर भारत में खेत और बागान की सीधी डिलीवरी। त्वरित कोट के लिए आज संपर्क करें।'
+        : 'Pure vermicompost supplier in Mohali, Punjab — 50 kg bulk bags, direct farm and orchard dispatch across North India. Request a quick quote.',
       canonicalUrl: `${SITE_URL}/`,
     });
     this.seo.injectJsonLd(localBusinessSchema());
